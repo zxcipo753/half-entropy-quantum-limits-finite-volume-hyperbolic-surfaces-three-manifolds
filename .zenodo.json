@@ -1,0 +1,27 @@
+{
+  "title": "Half entropy and quantum limits on finite-volume hyperbolic surfaces and three-manifolds",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-28",
+  "version": "1.0.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Peng, Qian",
+      "orcid": "0009-0009-2486-2485"
+    },
+    {
+      "name": "Wu, Peiwei",
+      "orcid": "0009-0008-3096-1669"
+    }
+  ],
+  "description": "For each complete finite-area hyperbolic surface we prove that the time-one metric entropy of every probability quantum limit of Laplace eigenfunctions exceeds one half by a fixed positive amount. The same non-effective gap bounds the total mass on periodic geodesics below one half. On finite-volume hyperbolic three-manifolds the entropy is at least one. Equality forces a mixture of Liouville probabilities on the unit tangent bundles of immersed finite-area totally geodesic surfaces, so the inequality is strict in their absence. The proof couples the description costs of the forward and backward geodesic endpoints. A fourth moment and a discretized projection theorem constrain their growth at complementary scales. In dimension three, averages over expanding lines relate the exceptional directions to invariant measures on the frame bundle.",
+  "keywords": [
+    "quantum limits",
+    "Kolmogorov-Sinai entropy",
+    "hyperbolic manifolds",
+    "geodesic flow",
+    "discretized projections",
+    "measure rigidity"
+  ]
+}
