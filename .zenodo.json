@@ -3,7 +3,6 @@
   "upload_type": "publication",
   "publication_type": "preprint",
   "publication_date": "2026-12-28",
-  "version": "1.0.0",
   "language": "eng",
   "creators": [
     {
@@ -15,13 +14,14 @@
       "orcid": "0009-0008-3096-1669"
     }
   ],
-  "description": "For each complete finite-area hyperbolic surface we prove that the time-one metric entropy of every probability quantum limit of Laplace eigenfunctions exceeds one half by a fixed positive amount. The same non-effective gap bounds the total mass on periodic geodesics below one half. On finite-volume hyperbolic three-manifolds the entropy is at least one. Equality forces a mixture of Liouville probabilities on the unit tangent bundles of immersed finite-area totally geodesic surfaces, so the inequality is strict in their absence. The proof couples the description costs of the forward and backward geodesic endpoints. A fourth moment and a discretized projection theorem constrain their growth at complementary scales. In dimension three, averages over expanding lines relate the exceptional directions to invariant measures on the frame bundle.",
+  "description": "The first release treated probability quantum limits in finite volume. This source revision proves an absolute entropy gap above half the maximal curvature-normalized rate on complete hyperbolic surfaces and three-manifolds, including those with immersed totally geodesic surfaces. The main theorem allows sufficiently small mass loss and a small logarithmic spectral error. A separate criterion permits any positive surviving mass when the escaping part is separated on the logarithmic distance scale, with a correspondingly scaled residual. After normalization the same gap bounds the total periodic mass. The base projection satisfies a weighted mass bound on volume-null sets in terms of their Hausdorff dimensions. On surfaces it has an absolutely continuous part of uniformly positive mass. The estimates are uniform for scalar observations of unitary flat bundles. The proof counts lifts through thin regions and uses complementary endpoint costs. In dimension three small projections give a common circle, and oscillation along its tangent rules out equality.",
   "keywords": [
     "quantum limits",
     "Kolmogorov-Sinai entropy",
     "hyperbolic manifolds",
     "geodesic flow",
     "discretized projections",
-    "measure rigidity"
-  ]
+    "logarithmic quasimodes"
+  ],
+  "version": "1.0.1"
 }

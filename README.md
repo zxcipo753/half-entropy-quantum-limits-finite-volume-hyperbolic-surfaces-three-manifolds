@@ -3,27 +3,41 @@
 Qian Peng and Peiwei Wu · December 28, 2026  
 Correspondence to [Qian Peng](mailto:qianpeng@student.unimelb.edu.au)
 
-[Preprint](main.pdf) · [LaTeX source](main.tex) · [Finite checks](verify.py) · [Citation](CITATION.cff)
+[Revised source](main.tex) · [Finite checks](verify.py) · [Citation](CITATION.cff) · [First release](https://doi.org/10.5281/zenodo.25718221)
 
-## Results
+## Versions
 
-The curvature is $-1$. Entropy is measured in nats for the time-one map of unit speed geodesic flow. We consider probability semiclassical limits of exact, normalized Laplace eigenfunctions, without a Hecke condition. On a noncompact manifold this requires that the defining subsequence lose no mass at infinity.
+The date above is the first release date. The PDF distributed with v1.0.0 describes the original theorems. In particular, it gives a manifold-dependent surface gap and a three-dimensional equality criterion. Any `main.pdf` alongside this revision is that historical PDF. The revised results below are in `main.tex`. The source archive excludes the historical PDF. No new release number has been assigned.
 
-* On each fixed compact or finite-area hyperbolic surface $M$ there is a non-effective $\epsilon_M>0$ such that $h_\mu\ge 1/2+\epsilon_M$. The mass on the union of all periodic orbits is at most $1/2-\epsilon_M$.
-* On a finite-volume hyperbolic three-manifold, $h_\mu\ge 1$. Equality forces a mixture of the pushforwards of Liouville probabilities on the unit tangent bundles of immersed finite-area totally geodesic surfaces. Hence $h_\mu>1$ when there are no such surfaces.
-* In dimension three the total periodic mass is strictly below $1/2$ for each limit. There is a uniform gap for the mass on any fixed finite family of periodic orbits.
+## Results in the revised source
 
-The argument gives no uniform three-dimensional entropy gap and does not realize any equality candidate. It leaves open positive periodic mass and the full Rudnick–Sarnak quantum unique ergodicity conjecture.
+Let $M$ be a complete connected hyperbolic manifold without boundary of dimension $n+1$, with curvature $-1$ and $n=1$ or $2$. Each sequence is on a fixed base. Entropy is measured in nats for the time-one map of the unit speed geodesic flow. No Hecke condition is imposed.
+
+There are absolute $\epsilon,\eta>0$ such that for a semiclassical limit $\mu$ of unit states satisfying
+
+$$
+\limsup_{h\to0}\frac{\log(1/h)}h\|(-h^2\Delta-1)u_h\|_2\le\eta,
+\qquad m_0=\mu(T^*M)\ge 1-\eta,
+$$
+
+the probability $\nu=\mu/m_0$ has $h_\nu\ge n(1/2+\epsilon)$ and $\nu(\mathcal P)\le 1/2-\epsilon$ for the union $\mathcal P$ of all periodic orbits. This includes every probability quantum limit of exact eigenfunctions in finite volume. The constants are non-effective. The theorem leaves open positive periodic mass for eigenfunctions and does not prove quantum unique ergodicity.
+
+* Write $\beta=\pi_*\nu$. For countably many disjoint volume-null Borel sets $D_j$ with Hausdorff dimensions $s_j$, the sum of $(1-(s_j-1)_+/2)\beta(D_j)$ is at most $1/2-\epsilon$. On a surface the absolutely continuous part of $\beta$ has mass at least $2\epsilon$.
+* In dimension three every Borel set $D$ of Hausdorff dimension at most two satisfies $2\nu(\mathcal P)+\nu(\pi^{-1}D\setminus\mathcal P)\le1-2\epsilon$. This includes countable unions of immersed smooth surfaces.
+* The same estimates hold for scalar observations on unitary flat bundles of varying fiber and holonomy, including observations summed over the sheets of varying covers of a fixed base.
+* If the critical exponent of the group is less than $n(1/2+\epsilon)$, Corollary 4 gives a lower bound on the sum of the scaled residual and the norm outside each prescribed compact set. The frequency threshold can depend on the manifold and the set.
+* Corollary 5 permits any surviving mass $m_0>0$ if, for some $c>0$, the liminf of the mass inside a ball of radius $c\log(1/h)$ about a fixed point is $m_0$. Equation (9.2) gives a more general test using the distribution of rescaled distances and disjoint transition regions. The allowed scaled residual is then $\eta\sqrt{m_0}$.
 
 ## Reading guide
 
-Sections 2–4 construct an orbit cost with a separate charge for cusp excursions, propagate each endpoint observation, and couple the resulting paths using their common behavior near time zero. Sections 5–6 compare two forward cubes with a single backward cube and use the large-subset form of the discretized projection theorem. Sections 7–8 estimate exceptional directions in the boundary plane. Proposition 8.1 describes vague limits of sequences of probability quantum limits with entropy tending to one. Section 9 derives the periodic-mass bounds.
+Sections 2–4 count lifts through the thin part, descend finite-range operators and couple endpoint costs using a shared short observation. Sections 5–6 force equality on dual intervals and compare two forward cubes against one backward cube. Section 7 proves the required real and complex projection estimates. In Section 8 the remaining complex case gives a common circle. A count of close projected pairs and cancellation along the tangent exclude that case. Section 9 estimates the dimension of base projections by counting orbit names. It also proves the bundle and escape estimates. Appendix A gives a separate criterion using expanding lines.
 
 ## Reproducing the finite checks
 
-From this directory run the following commands before rebuilding the PDF. Python 3.8 or later and the standard library suffice for the program.
+Python 3.8 or later with its standard library suffices. Run these commands before any local rebuild.
 
 ~~~sh
+export OMP_NUM_THREADS=1
 shasum -a 256 -c SHA256SUMS.txt
 python3 -I -B verify.py
 ~~~
@@ -36,14 +50,11 @@ python3 -I -B verify.py
 | Weighted matching for a rational isometry | 3,888 |
 | Complementary increments in finite profiles | 2,031 |
 | Fourier fourth moments, covariance and flat examples | 162 |
-| Total | 41,486 |
+| Complex scalar identities and tangential scales | 18,311 |
+| Total | 59,797 |
 
-The program uses exact integer and rational arithmetic and raises an exception on failure. The counts refer to finite examples. The program does not verify propagation, limiting path laws, projection or measure-classification theorems, or the main analytic conclusions.
+The checks use integers and rational numbers. Failure raises an exception. These examples cover only the stated finite calculations. All propagation, limiting, projection, measure-theoretic and entropy arguments are analytic.
 
 ## Building the paper
 
-~~~sh
-tectonic main.tex
-~~~
-
-The bibliography is included in the source. The checksum manifest covers the six supplied files other than itself, including the hidden metadata file. A fresh PDF build may have different timestamps and a different checksum.
+The bibliography is included in the source. Run `tectonic main.tex` in a fresh directory containing the revised source to build the corresponding PDF. Within the source archive, `SHA256SUMS.txt` covers the five companion files including the hidden `.zenodo.json`. In the full directory the manifest also covers the historical PDF and the source archive.

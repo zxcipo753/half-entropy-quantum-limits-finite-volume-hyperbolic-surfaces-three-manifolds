@@ -27,124 +27,209 @@ hyperbolic surfaces and three-manifolds}
 \maketitle
 \vspace{-1.1em}
 \begin{abstract}
-On each complete finite-area hyperbolic surface, the entropy of every probability quantum limit of
-Laplace eigenfunctions exceeds one half by a fixed positive amount. The same gap bounds the total mass
-on periodic geodesics below one half. On a finite-volume hyperbolic three-manifold the entropy is at
-least one, and equality forces a mixture of Liouville probabilities carried by immersed finite-area
-totally geodesic surfaces. Thus the inequality is strict in their absence. We couple the costs of
-describing the two endpoints of a geodesic over logarithmic time intervals. At half entropy a fourth
-moment forces complementary covering exponents on every pair of dual scales. A discretized projection
-theorem excludes this behavior on surfaces. In dimension three, averages along expanding lines identify
-the measures for which the projection argument can fail.
+There is an absolute \(\epsilon>0\) such that on every complete connected
+hyperbolic manifold without boundary of dimension \(n+1\) with \(n\in\{1,2\}\),
+each probability quantum limit of Laplace
+eigenfunctions has time-one entropy at least \(n(1/2+\epsilon)\).
+The total mass on periodic geodesics is at most \(1/2-\epsilon\).
+On a surface the base projection has an absolutely continuous part of mass at least \(2\epsilon\).
+In particular the gap holds in finite volume, even in the presence of immersed
+totally geodesic surfaces in dimension three. It persists for normalized limits
+when both the loss of mass and the coefficient of the \(h/|\log h|\) spectral
+error for \(-h^2\Delta-1\) are sufficiently small.
+The constants are uniform for scalar observations on unitary flat bundles.
+We count lifts of orbit segments through the thin part and transfer fixed-range
+operator estimates from the universal cover. At half entropy the two endpoint
+costs must be complementary on every pair of dual scales. Small projections then
+force one dimension of growth on each side. In dimension three this leaves a
+common circle, along which the phase still oscillates.
 \end{abstract}
 
 \section{The entropy threshold}\label{sec:1}
 
-Let \(M=\Gamma\backslash\mathbb H^{n+1}\) be a complete connected hyperbolic manifold of finite volume
-and curvature \(-1\), without boundary, with \(n=1\) or \(2\). On \(S=S^*M\) we use the metric to
-identify vectors and covectors. Write \(g^t\) for unit speed geodesic flow, \(m\) for Liouville
-probability and \(h_\mu=h_\mu(g^1)\) for metric entropy in nats. In this normalization \(h_m=n\).
+Let \(M=\Gamma\backslash\mathbb H^{n+1}\) be a complete connected hyperbolic manifold
+of curvature \(-1\), without boundary, with \(n\in\{1,2\}\). On \(S=S^*M\) identify
+vectors and covectors by the metric. Write \(g^t\) for unit speed geodesic flow,
+\(h_\nu=h_\nu(g^1)\) for metric entropy in nats, and \(\mathcal P\) for the union
+of all periodic orbits. In finite volume the Liouville probability \(m\) has \(h_m=n\).
 
-A \emph{probability quantum limit} is a probability measure \(\mu\) obtained along a sequence \(h\to0\) with
+Let \(P=\sqrt{-\Delta_M}\), \(L=\log(1/h)\). For unit vectors \(u_h\) in the domain of
+\(P^2\) consider a semiclassical limit along a sequence \(h\downarrow0\),
 \[
- -h^2\Delta_M u_h=u_h,\qquad \|u_h\|_{L^2(M)}=1,\qquad
  \langle\operatorname{Op}_h(a)u_h,u_h\rangle\longrightarrow\int a\,d\mu
+ \qquad (a\in C_c^\infty(T^*M)),
 \]
-for every \(a\in C_c^\infty(T^*M)\), using any standard local semiclassical quantization. Ellipticity
-and the commutator identity give support on \(S\) and flow invariance. The probability hypothesis is
-automatic on compact \(M\). In the presence of cusps it requires that no mass escape along the defining
-subsequence. We impose no Hecke or reality condition. Let \(\mathcal P\subset S\) be the union of all
-periodic orbits.
+in any standard local quantization. Put \(m_0=\mu(T^*M)\) and, for \(m_0>0\),
+\(\nu=\mu/m_0\). For exact eigenfunctions \(h^2P^2u_h=u_h\) we call a limit with
+\(m_0=1\) a probability quantum limit. We impose no Hecke or reality condition.
 
-\begin{theorem}[Surfaces]\label{surf}
-For each finite-area hyperbolic surface \(M\) there is an \(\epsilon_M>0\) such that every probability
-quantum limit satisfies
+\begin{theorem}[Uniform entropy gap]\label{gap}
+There are absolute constants \(0<\epsilon,\eta<1/2\) with the following property.
+On every such \(M\), if
+\begin{equation}\label{defect}
+ \limsup_{h\to0}\frac{L}{h}\,\|(h^2P^2-1)u_h\|_2\le\eta,
+ \qquad m_0\ge 1-\eta ,
+\end{equation}
+then \(\nu\) is a flow-invariant probability on \(S\) and
 \[
- h_\mu\ge \tfrac12+\epsilon_M,\qquad
- \mu(\mathcal P)\le\tfrac12-\epsilon_M.
+             h_\nu\ge n(1/2+\epsilon),\qquad
+             \nu(\mathcal P)\le 1/2-\epsilon .
 \]
 \end{theorem}
 
-\begin{theorem}[Three-manifolds]\label{three}
-On a finite-volume hyperbolic three-manifold every probability quantum limit satisfies \(h_\mu\ge1\). If
-\(h_\mu=1\), then \(\mu\) is a mixture of the pushforwards of normalized Liouville measures on
-\(S^*\Sigma\) under totally geodesic isometric immersions \(i:\Sigma\to M\) of complete finite-area
-hyperbolic surfaces. In particular, if no such immersion exists, then \(h_\mu>1\).
-\end{theorem}
+In particular this holds for all probability quantum limits, with the same constants
+over all finite-area surfaces and finite-volume three-manifolds. Each defining
+sequence lives on one fixed manifold. The constants are non-effective and give no
+common frequency threshold. The proof works also for infinite-volume quotients
+under \eqref{defect}. On a compact quotient the mass condition is automatic.
+Indeed a spectral cutoff equal to one near \(hP=1\) removes \(O(h/L)\) in norm by the spectral theorem.
+Local ellipticity puts \(\mu\) on \(S\), and the commutator identity divided by \(h\)
+gives flow invariance since the residual is \(o(h)\). Positivity and exhaustion give
+\(m_0\le1\).
 
-Here the map on unit bundles is induced by \(di\) after metric identification. A mixture means a
-probability integral. The equality assertion is a necessary condition and provides no realization of
-these measures as quantum limits.
+One can also take \(u_h\in\operatorname{Dom} P\) and replace the residual
+in \eqref{defect} by \(2\|(hP-1)u_h\|_2\). Indeed first cut off to
+\(|hP-1|\le\sqrt h\), losing \(O(\sqrt h/L)\) in norm. On this interval
+\(|h^2P^2-1|\le(2+\sqrt h)|hP-1|\), so after renormalization the
+limsup in \eqref{defect} is at most \(\eta\).
 
-\begin{corollary}\label{period}
-In dimension three \(\mu(\mathcal P)<1/2\) for every probability quantum limit. For each fixed finite
-union \(D\) of periodic orbits there is \(\epsilon_{M,D}>0\) with \(\mu(D)\le1/2-\epsilon_{M,D}\) for
-all such limits.
+\begin{corollary}[Mass on small sets]\label{planes}
+Under \eqref{defect} let \(\beta=\pi_*\nu\), with \(\pi:S\to M\) the base
+projection. For countably many disjoint Borel sets \(D_j\subset M\) of
+Riemannian volume zero and Hausdorff dimension \(s_j\),
+\begin{equation}\label{smallmass}
+        \sum_j \left(1-\frac{(s_j-1)_+}{2}\right)\beta(D_j)
+                         \le 1/2-\epsilon .
+\end{equation}
+On a surface the absolutely continuous part of \(\beta\) has mass at least
+\(2\epsilon\). In dimension three, for every Borel set \(D\) of Hausdorff
+dimension at most two,
+\[
+       2\nu(\mathcal P)+\nu(\pi^{-1}D\setminus\mathcal P)\le1-2\epsilon .
+\]
+This includes every countable union of immersed smooth surfaces.
+In dimension three \(\nu\) also cannot be a mixture of pushforwards to \(S^*M\)
+of Liouville probabilities on the unit bundles of complete finite-area
+totally geodesic immersed surfaces.
 \end{corollary}
 
-The surface gap is non-effective. In dimension three our argument gives no uniform entropy gap. It gives
-a restriction on vague limits of sequences with entropy tending to one, which we use for the uniform
-assertion about \(D\).
+\begin{corollary}[Flat bundles and covers]\label{flat}
+Theorem~\ref{gap} and Corollary~\ref{planes} hold with the same constants for
+scalar observations of sections of unitary flat bundles over \(M\), using
+the connection Laplacian. The separable Hilbert fiber and holonomy may vary
+with \(h\). In particular one may take scalar states on arbitrary varying
+Riemannian covers of \(M\), summing the observations over the sheets over
+each base chart. Both the limit and the mass hypothesis are on the fixed base.
+\end{corollary}
+
+\begin{corollary}[Escape from compact sets]\label{compactescape}
+Let \(o\in\mathbb H^{n+1}\) and set
+\[
+ \delta_\Gamma=\limsup_{T\to\infty}T^{-1}
+       \log\#\{\gamma\in\Gamma:d(o,\gamma o)\le T\}.
+\]
+If \(\delta_\Gamma<n(1/2+\epsilon)\), there is an absolute \(C\) such
+that for each compact \(K\subset M\), for all sufficiently small \(h\),
+\[
+ \|u\|_2\le C\left(\frac{L}{h}\|(h^2P^2-1)u\|_2+
+                         \|1_{M\setminus K}u\|_2\right)
+ \qquad (u\in\operatorname{Dom}P^2).
+\]
+The threshold may depend on \(M,K\). This also holds for the bundles in
+Corollary~\ref{flat}, uniformly in the bundle.
+\end{corollary}
 
 \subsection*{Context}
-The conjecture of Rudnick and Sarnak \cite{RS} would give \(\mu=m\) on compact negatively curved
-manifolds. For compact hyperbolic manifolds the estimate of Anantharaman and Nonnenmacher
-\cite[Theorem~1.2, (1.3)]{AN} gives \(h_\mu\ge n/2\). Dyatlov \cite[Conjecture~9]{D} asks whether this
-inequality is strict. To see what is at stake, let \(\gamma\) be the invariant probability on a periodic
-orbit. Then
+The conjecture of Rudnick and Sarnak \cite{RS} would give \(\mu=m\) for Laplace
+eigenfunctions on compact negatively curved manifolds. For compact hyperbolic
+manifolds Anantharaman and Nonnenmacher \cite[Theorem~1.2, (1.3) and Remark~1.3]{AN}
+give \(h_\mu\ge n/2\), also for residual \(o(h/L)\).
+Dyatlov \cite[Conjecture~9]{D} asks whether the inequality is strict.
+For comparison, if \(\gamma\) is arclength probability on one periodic orbit, then
 \[
  \mu_c=(1-c)m+c\gamma,\qquad h_{\mu_c}=(1-c)n \quad(0<c<1).
 \]
-At \(c=1/2\) this invariant probability has full support and attains the threshold. In particular, the
-full-support theorem of Dyatlov and Jin \cite{DJ} on compact hyperbolic surfaces leaves this possibility
-open. The support theorem of Kim and Miller \cite[Theorems~1.1 and 1.2]{KM} for compact hyperbolic
-manifolds also allows this example. We use \(\mu_c\) only to compare constraints on invariant measures.
-No eigenfunction sequence realizing it is known to us.
+At \(c=1/2\) this probability has full support and attains the threshold. Thus the
+support theorems of Dyatlov and Jin \cite{DJ} and Kim and Miller
+\cite[Theorems~1.1 and~1.2]{KM} on compact hyperbolic manifolds are compatible
+with it. This example compares restrictions on invariant measures only.
 
-For compact hyperbolic surfaces Cohen and Dyatlov have announced a universal positive gain \cite{talk}.
-Zhang \cite{Zhang} has announced strict mass bounds for closed geodesics and finite unions. The closed
-Anosov surface result of Peng and Wu \cite{AS} specializes to a strict gap in curvature \(-1\). For
-closed three-manifolds the estimates in \cite{WP,PW} are stronger than Theorem~\ref{three}, including
-when there are immersed totally geodesic surfaces. We give a proof covering the finite-volume case
-without invoking these gap results. In particular the analysis of possible equality in
-Theorem~\ref{three} concerns the difficulty that remains when compactness is dropped.
+For compact hyperbolic surfaces Cohen and Dyatlov have announced a universal
+improvement \cite{talk}. Zhang \cite{Zhang} has announced strict closed-orbit
+mass bounds, including finite unions on compact hyperbolic surfaces. The result of
+Peng and Wu \cite{AS} for closed Anosov surfaces also gives a strict gap in
+constant curvature. In dimensions at least three \cite{WP,PW} give explicit
+gaps on closed real hyperbolic manifolds, with a polynomial bound in
+dimensions at least four in \cite{poly}. For noncompact finite-area surfaces
+Cohen, Li and Tao \cite[Theorem~1]{CLT} give a universal positive lower bound
+on the mass of high-frequency eigenfunctions in a bounded region depending on the
+surface. Such a lower bound alone does not supply the near-full mass in
+\eqref{defect}. Our result concerns the entropy of the normalized limit under
+that hypothesis. None of these recent estimates is used as a premise.
+
+For entropy bounds with hard logarithmic spectral windows on closed Anosov
+manifolds see \cite{E}. The small coefficient in \eqref{defect} matters.
+Even on compact hyperbolic manifolds, a sufficiently large fixed multiple
+of \(h/L\) allows a periodic-orbit limit, and arbitrarily small positive
+multiples allow positive periodic mass \cite[Corollary~1.10]{ES}.
+For centers \(E_h\to1\) replace \(h\) by \(h/\sqrt{E_h}\), dividing
+the residual by \(E_h\) without changing the limit.
+For flat bundles, compare the density-one results of \cite{MM} and the
+arithmetic equidistribution theorem of \cite{Ma} for joint Hecke
+eigensections in a specified family. Corollary~\ref{flat} only observes
+the base and requires no restriction on the unitary holonomy.
+
+For the projection to the base, Ledrappier and Lindenstrauss
+\cite[Theorem~1.1 and Corollary~1.2]{LL} give the dimension and absolute
+continuity results underlying the surface case on compact surfaces.
+We give a direct argument using lifted orbit names, including on noncompact
+quotients. In dimension three we condition on past names to estimate the
+mass of a ball in the base. For different bounds on components charging
+smooth patches in the closed case see \cite{residuals}.
 
 \subsection*{Method}
-We use the orbit descriptions and comparison of endpoint operators developed in \cite{WP,PW}, and the
-fourth-moment approach to nonlinear uncertainty of Cohen and Dyatlov \cite[Section~3.2]{CD}. We describe
-the changes required for finite volume. A word recording an excursion into a cusp can have many lifts.
-Section~\ref{sec:2} charges this ambiguity to visits outside a compact core. Section~\ref{sec:3} works
-with finite-range kernels on the universal cover so that the logarithmic propagation estimates remain
-uniform at small injectivity radius.
+We develop the orbit costs and boundary comparison of \cite{WP,PW} in a setting
+where injectivity radii can tend to zero. A name recording an excursion outside
+a compact core can have many lifts. Section~\ref{sec:2} pays for this ambiguity
+one step at a time. In Section~\ref{sec:3} we work with finite-range kernels on
+the universal cover. Integrating local norm estimates over the centers of balls
+makes their constants independent of the local covering multiplicity.
 
-Put \(L=\log(1/h)\). The resolution of the forward endpoint after time \(tL\) is \(h^t\), and the
-backward endpoint plays the same role for negative time. We record accumulated description costs as
-paths \(A,B\) on \([0,1]\). Each sign can be analyzed up to a time arbitrarily close to \(L\). A joint
-classical description of both full intervals would require more. Instead we couple the path laws using
-operator norms and a common short observation near time zero (Section~\ref{sec:4}).
-
-At the threshold, Section~\ref{sec:5} gives
+The resolution of the forward endpoint after time \(tL\) is \(h^t\). The backward
+endpoint plays the same role for negative time. We record cumulative description
+costs as Lipschitz paths \(A,B\) on \([0,1]\). Each sign can be observed almost up
+to time \(L\). To couple the two laws we use operator norms and one common short
+observation near time zero (Section~\ref{sec:4}). At half entropy a fourth moment
+gives, on every pair of dual intervals,
 \[
- A(t)+B(1)-B(1-t)=nt.
+             A(t)-A(r)+B(1-r)-B(1-t)=n(t-r).
 \]
-For \(n=1\), the pairs \((0,t)\) and \((t,0)\), taken with equal probabilities, satisfy this identity
-and have the right mean costs. Neither pair has both initial slopes positive. The common short
-observation lets us select a different coupling that does have such pairs. Section~\ref{sec:6} compares
-two forward cubes against one backward cube. Variation of the mixed derivative gives many small
-projections of large subsets of a single product set, contradicting the discretized projection theorem
-on a surface.
+This identity alone allows the pairs of paths \((0,t)\) and \((t,0)\) with equal
+weights when \(n=1\). The short observation lets us select a pair with both
+initial slopes positive.
 
-In dimension three the projection directions can degenerate along a boundary circle.
-Sections~\ref{sec:7} and~\ref{sec:8} reduce this obstruction to counting points in thin strips. A time
-average of expanding lines and Ratner's theorem control that count whenever a test function separates
-the measure from the projected plane measures and ambient volume. Section~\ref{sec:9} supplies the
-entropy normalization and finishes the periodic-orbit bounds.
+Following the fourth-moment approach to nonlinear uncertainty of Cohen and
+Dyatlov \cite[Section~3.2]{CD}, we compare two forward cubes against one common
+backward cube. Varying the latter gives small projections of large, possibly
+different, parts of one product set. We use the graph and scalar arguments of
+O'Regan, Shmerkin and Wang \cite{OSW} and Wu and Peng \cite{WP}, giving the
+proofs needed here. Each endpoint must grow at rate at least one. This excludes
+half entropy on surfaces and forces \(A(t)=B(t)=t\) in dimension three. There the complex slopes
+must be nearly real after division by a common slope. This puts both endpoint
+sets near one circle. After straightening it, a count of close projected pairs
+gives thin strips in smaller cubes. Overlapping scales preserve their direction
+down to the scale where one-dimensional Fourier cancellation applies.
+Section~\ref{sec:9} gives the dimension estimates behind
+Corollary~\ref{planes} and a criterion for smaller surviving masses (Corollary~\ref{movingcore}). Appendix~\ref{sec:appendix}
+gives a separate criterion for nonconcentration of projection directions
+using expanding lines.
 
-We may assume \(M\) oriented. On the orientation double cover take the pullback of \(u_h\) divided by
-\(\sqrt{2}\). Local quantization shows that its limits project to \(\mu\), and properness gives
-tightness. This extension adds zero entropy since a choice of initial lift determines all its iterates.
-Projection preserves the asserted form of the immersed measures. The preimage of a periodic orbit is a
-finite union of periodic orbits.
+We may assume \(M\) oriented. On the orientation double cover take the pullback of
+\(u_h\) divided by \(\sqrt{2}\). The residual norm is unchanged. Local quantization
+shows that a lifted limit projects to \(\mu\), with the same mass by properness.
+The extension adds zero entropy since a choice of initial lift determines all its
+iterates. The preimage of a periodic orbit is a finite union of periodic orbits.
+We prove the geometric mass estimates directly on the original manifold.
 
 \section{A smooth cost for an orbit segment}\label{sec:2}
 
@@ -158,7 +243,7 @@ C\) on \(S\), constant off a compact set, satisfying
 \begin{equation}\label{eq:2.1}
 \int f\,d\mu\le h_\mu+\eta.
 \end{equation}
-Here \(C\) can be kept fixed as \(\eta\downarrow0\) and \(\mu\) varies. The covering constant below may
+Here \(C\) depends only on the dimension. The covering constant below may
 depend on the construction.
 
 In a boundary chart use upper half-space coordinates \((b,y)\in\mathbb R^n\times\mathbb R_+\). The
@@ -249,7 +334,7 @@ Apply the offset estimate to a separated subset at scale \(e^{-vL}\) and integra
 proves \eqref{eq:2.2}.
 \end{proof}
 
-\section{Endpoint analysis of an eigenfunction}\label{sec:3}
+\section{Endpoint analysis at logarithmic times}\label{sec:3}
 
 We use stationary phase, the fixed-time wave graph and semiclassical ellipticity in the conventions of
 \cite{Zw}. For the relation between boundary transforms and quantization along the weak foliations see
@@ -289,7 +374,8 @@ The sign \(+\) records the forward endpoint of the input covector and \(-\) the 
 a finite family of small cotangent patches over a compact set, both endpoints within their respective
 charts. Use fixed pseudodifferential cutoffs on the input whose squared principal symbols sum to
 \(\chi(z)^2\psi(|\zeta|)^2\), where \(\chi,\psi\) are smooth, \(0\le\chi,\psi\le1\), \(\chi\) is
-compactly supported, and \(\psi=1\) near 1. For compact \(M\) take \(\chi=1\). Apply \eqref{eq:3.1}
+compactly supported, and \(\psi\in C_c^\infty((0,\infty))\) equals one near 1.
+For compact \(M\) take \(\chi=1\). Apply \eqref{eq:3.1}
 after these cutoffs, with cutoff one over their microsupports. With the target spaces carrying
 \(d\lambda\,db\), stack the transforms into two columns \(V_+,V_-\), indexed by the patches. Fixed-scale
 calculus gives
@@ -297,8 +383,7 @@ calculus gives
 \|V_\sigma\|\le1+o(1),\quad
  V_\sigma^*V_\sigma u_h=\chi^2 u_h+o_{L^2}(1).
 \end{equation}
-For the second assertion use the eigenvalue equation and elliptic localization, or a smooth spectral
-cutoff equal to one at 1. Write \(Z_\sigma=V_\sigma u_h\) and \(T=V_+V_-^*\).
+For the second assertion use a smooth spectral cutoff equal to one near 1 and the residual bound. Write \(Z_\sigma=V_\sigma u_h\) and \(T=V_+V_-^*\).
 
 \begin{lemma}[Change of endpoint]\label{change}
 Consider an entry of \(T\) restricted on the left and right by measurable endpoint sets \(X,Y\),
@@ -344,15 +429,28 @@ For a smooth bounded \(F\) constant off a compact set, define the path in each c
 \]
 These paths are \(\|F\|_\infty\)-Lipschitz. We use the same notation for multiplication by their values.
 
+For a defining sequence write
+\[
+ d_* = \limsup_{h\to0}(L/h)\|(h^2P^2-1)u_h\|_2,\qquad
+ b_\chi^2=1-m_0+\int(1-\chi)^2\,d\mu .
+\]
+The spectral theorem gives, for \(|s|\le L\),
+\begin{equation}\label{wave-error}
+ \| (e^{-isP}-e^{-is/h})u_h\|_2
+ \le (|s|/h)\|(h^2P^2-1)u_h\|_2 .
+\end{equation}
+Here \(|hP-1|\le |h^2P^2-1|\) in the spectral variable. When \(d_*<\infty\), for fixed compact
+base cutoffs the spatial masses converge to the corresponding integrals against
+\(\mu\), by inserting a smooth energy cutoff and using local ellipticity.
+Consequently \(\|(1-\chi)u_h\|_2\to b_\chi\).
+
 \begin{proposition}[One-sided mean]\label{one}
-For any defining sequence of a probability quantum limit,
+For either sign, with a constant depending only on the dimension,
 \begin{equation}\label{eq:3.4}
 \limsup_{h\to0}\left|\langle A_{\sigma,F}(1)Z_\sigma,Z_\sigma\rangle
-                         -\int F\,d\mu\right|
- \le C_M\|F\|_\infty\,\|(1-\chi)\|_{L^2(\mu)}.
+                         -\int F\,d\nu\right|
+ \le C\|F\|_\infty (b_\chi+d_*) .
 \end{equation}
-The norm on the right uses the pullback of the base cutoff. The constant is independent of its support
-and of the derivatives of \(F\).
 \end{proposition}
 
 \begin{proof}
@@ -437,19 +535,29 @@ overlap this gives the pullback of the symbol times the cutoff weights. Summing 
 gives \eqref{eq:3.6}. For the operator comparison one can put both sides between a finite collection of
 microlocally unitary input chart maps and their adjoints. With cutoffs equal to one on slightly larger
 microsupports, the omitted terms have smoothing errors to arbitrary order by separation and
-\eqref{eq:3.5}. In particular this uses fixed-time graph calculus only. Choosing \(t\) with sign
-\(\sigma\), iteration in expectations on the eigenfunction costs \(O((1+L)h^{1-\rho})\). The cutoffs act
-as the identity on that eigenfunction. Thus
+\eqref{eq:3.5}. In particular this uses fixed-time graph calculus only. Choosing
+\(t\) with sign \(\sigma\), iterate in expectations on \(u_h\). At each step the
+wave with energy cutoff differs on that vector from a scalar of modulus one
+times \(u_h\) by \(O(\|(h^2P^2-1)u_h\|/h)\) by \eqref{wave-error}. The symbol
+norm bound is uniform in \(s\). The total calculus error is
+\(O((1+L)h^{1-\rho})\). Thus, with \(F_\infty\) the constant value off a compact
+set (take zero on compact \(M\)),
 \begin{equation}\label{eq:3.7}
-\langle Q_\sigma(a_s)u_h,u_h\rangle
-                         =\int F\,d\mu+o(1)
-             \quad(0\le s\le\rho L).
+\begin{split}
+ \langle Q_\sigma(a_s)u_h,u_h\rangle
+ &=\int F\,d\mu+(1-m_0)F_\infty
+       +O(d_*\|F\|_\infty)+o(1)\\
+ &\hspace{32mm}(0\le s\le\rho L).
+\end{split}
 \end{equation}
-At \(s=0\) use the ordinary semiclassical limit. A constant outside a compact set is allowed by the
-spectral normalization.
+For the initial value use the ordinary local limit for \(F-F_\infty\).
+The constant term uses \(Q_\sigma(\psi(p)^2)=\psi(hP)^2+o(1)\) in norm,
+whose expectation tends to one by spectral localization. On general
+quotients this comparison follows from the argument at \(t=0\) below.
 
-\emph{Uniform localization in finite volume.} One can perform \eqref{eq:3.6} with bounds independent of
-the local injectivity radius. We give the construction to specify the uniformity needed here.
+\emph{Uniform localization on the cover.} We give the construction to specify the
+uniformity needed in \eqref{eq:3.6} and \eqref{eq:3.7}.
+
 
 \smallskip
 \noindent\emph{(i)} Work first on \(\mathbb H^{n+1}\). Use fixed small charts, with compactly supported
@@ -476,7 +584,9 @@ costs a fixed factor. This proves the local comparison, the wave calculation and
 the frame integral and the bounded overlap of the base cutoffs.
 
 \smallskip
-\noindent\emph{(ii)} A wave factor with spectral cutoff \(\psi_1(h\sqrt{-\Delta})\) can be taken of
+\noindent\emph{(ii)} Take \(\psi_1\in C_c^\infty((0,\infty))\) equal to one on
+a neighborhood of \(\operatorname{supp}\psi\). A wave factor with spectral cutoff
+\(\psi_1(h\sqrt{-\Delta})\) can be taken of
 fixed propagation radius up to \(O(h^\infty)\) in norm. Extend \(\psi_1(h|\xi|)e^{-it|\xi|}\) evenly in
 the real frequency \(\xi\). Its Fourier transform outside \([-2,2]\) for \(|t|\le1\) has \(L^1\) tail
 \(O(h^N)\) for every \(N\), by integration by parts. Use a smooth truncation equal to one on \([-2,2]\)
@@ -496,22 +606,37 @@ and any \(R>0\), unfolding gives
 Thus the squared quotient norm is bounded by \(e^2\operatorname{vol}B(1+D)/\operatorname{vol}B(1)\).
 Products of these kernels periodize to the products, by unfolding. This proves \eqref{eq:3.6} on the
 quotient with the same power of \(h\), using the truncated waves. It also gives \(\|Q_\sigma(a)\|\le
-C_M\sup|a|+o(1)\). At fixed symbol the quantization agrees on compact sets with ordinary quantization to
+C\sup|a|+o(1)\). At fixed symbol the quantization agrees on compact sets with ordinary quantization to
 \(o(1)\). A pure spectral bump agrees globally to \(o(1)\) with the corresponding spectral operator by
 the same cover comparison at \(t=0\).
 
-In particular the constant in the global norm estimate uses a fixed propagation radius on the cover.
-Applying the same iteration to the truncated, periodized waves proves \eqref{eq:3.7} on \(M\). On the
-eigenfunction, each truncated wave differs from the appropriate unit scalar by \(O(h^\infty)\).
+On the support of a fixed \(\chi\) the periodized quantization may be
+compared with the input charts for \(V_\sigma\). Take finitely many
+patches with slightly larger injective lifts. For each pair of compact
+lifted patches only finitely many translates can meet the kernel range.
+Away from the diagonal in a common lift, the sign-chart calculus gives
+negligible terms to every order by separation, since each integration
+by parts gains at least \(h^{1-\rho}\). Near the diagonal the change
+rule and squared partition give the same local symbol, with error
+\(O_\chi(h^{1-\rho})\) for fixed symbol bounds. The number of translates
+here may depend on the chosen compact set. It does not enter the global
+norm bound.
 
-\emph{Comparison with reference rays.} Compare the integral of \(Q_\sigma(a_s)\) divided by \(L\) over
-\(0\le s\le \rho L\), sandwiched by \(\chi\), with \(V_\sigma^* A_{\sigma,F}(\rho)V_\sigma\). Their
-difference is \(O_{F,\chi}(L^{-1})+O_{F,\chi,\rho}(h^{1-\rho})\) by the reference-ray estimate in
-momentum derivatives, the Schur bound and the common symbol rule. Removing the two \(\chi\)'s in the
-expectation costs at most \(2(C_M\|F\|_\infty+o(1))\|(1-\chi)u_h\|_2\). Tightness and local convergence
-give convergence of this last norm to \(\|1-\chi\|_{L^2(\mu)}\). The unexamined end has length
-\((1-\rho)L\) and bounded cost. First take \(h\to0\), then \(\rho\uparrow1\). This proves
-\eqref{eq:3.4}.
+The leading norm constant uses only the geometry of a fixed ball upstairs.
+In particular it is uniform in the quotient, \(F\), and \(\rho\), though the
+remainder need not be. Iterating with the truncated waves proves \eqref{eq:3.7}
+on \(M\), since truncation adds \(O(h^\infty)\) per step.
+
+\emph{Comparison with reference rays.} Compare the integral of \(Q_\sigma(a_s)\)
+divided by \(L\) over \(0\le s\le \rho L\), sandwiched by \(\chi\), with
+\(V_\sigma^* A_{\sigma,F}(\rho)V_\sigma\). Their difference is
+\(O_{F,\chi}(L^{-1})+O_{F,\chi,\rho}(h^{1-\rho})\) by the reference-ray
+estimate in momentum derivatives, the Schur bound and the common symbol rule.
+Removing the two cutoffs costs at most \(2(C\|F\|_\infty+o(1))\|(1-\chi)u_h\|_2\)
+in expectation. Replacing the leading term in \eqref{eq:3.7} by \(\int F\,d\nu\)
+costs at most \(2(1-m_0)\|F\|_\infty\), and \(1-m_0\le b_\chi\).
+The end of the interval has length \((1-\rho)L\) and bounded cost. Take
+\(h\to0\) and then \(\rho\uparrow1\) to obtain \eqref{eq:3.4}.
 \end{proof}
 
 \subsection{A common law near the origin}\label{sec:3.3}
@@ -520,7 +645,7 @@ Fix \(c_* =1/10\). For a finite list of real observables \(F\) as above use the 
 \[
           G_F(t)=L^{-1}\int_0^{tL}F\circ g^s\,ds,\qquad |t|\le c_*.
 \]
-We use their joint limiting law on bounded Lipschitz paths vanishing at zero. On the positive side the
+When the defects tend to zero we use their joint limiting law on bounded Lipschitz paths vanishing at zero. On the positive side the
 endpoint version is \(A_{+,F}(t)\), and on the negative side it is \(-A_{-,F}(-t)\).
 
 We construct the law using expectations on \(u_h\). On a fixed spectral annulus the derivatives of order
@@ -534,23 +659,26 @@ phase with loss \(h^{-2\rho'}\) per power of \(h\). Indeed the rescaled stationa
 two amplitude derivatives per term of order one in \(h\), with additional derivatives controlled in the
 same symbol class. Taking sufficiently many terms absorbs the fixed derivative loss of the remainder.
 The rescaled norm bound then gives \(O(h^{1-2\rho'})\) at principal order. Insert a common cutoff equal
-to one near the energy shell, removing powers of that cutoff on the eigenfunction. For any polynomial in
+to one near the energy shell, removing powers of that cutoff on the state by spectral localization. For any polynomial in
 finitely many path values the limiting expectation is bounded by its supremum over the compact Lipschitz
 path space and is positive on squares. In fact one may quantize the smooth square root of
 \(B^2-|P(G)|^2\) for \(B>\sup|P|\), with a shell cutoff. The sum of the squared norms of this operator
 and the quantization of \(P(G)\), applied to \(u_h\), is \(B^2+o(1)\). The constant polynomial one has
 expectation tending to one. Thus subsequential expectations on a countable dense polynomial algebra
-define a probability law by uniform approximation. For a diagonal sequence we use the same argument on
-successive finite sets of polynomials, with a common bound on the Lipschitz constants.
+define a probability law by uniform approximation. Below we take these limits
+on a diagonal with \(d_*\to0\), \(m_0\to1\), bounded \(\|F\|_\infty\) and
+convergent \(\int F\,d\nu\). All estimates with symbol derivatives are first
+made for fixed data.
 
-The law has stationary increments within the interval. Translate all integration intervals in a
-polynomial of increments by the same \(sL\) while they stay inside. Conjugating by the wave group
-preserves the state up to phase. The symbols at every intermediate shift have the same derivative
-bounds. Fixed-time isotropic Egorov iterated \(O(L)\) times gives \(o(1)\) error, as each step costs a
-positive power of \(h\). This proves equality of the translated increment laws, first for rational
-translations and times and then by continuity. Applying this calculation to the integrand \(F\circ g^s\)
-for \(|s|\le c_*L\) gives expectation \(\int F\,d\mu+o(1)\) uniformly in \(s\). Integration yields
-\(\mathbb E G_F(t)=t\int F\,d\mu\).
+The resulting law has stationary increments within the interval. Translate all
+integration intervals in a polynomial of increments by the same \(sL\) while
+they stay inside. At every intermediate shift the derivative bounds persist.
+Iterate fixed-time isotropic Egorov \(O(L)\) times. Each step costs a positive
+power of \(h\) in the calculus, and \eqref{wave-error} costs a total
+\(O(d_*)+o(1)\) in expectation, with leading constant depending only on the
+polynomial and the common path bound. This proves translation invariance first
+at rational times and then by continuity. Applied to the integrand, the same
+argument gives \(\mathbb E G_F(t)=t\lim\int F\,d\nu\) in the limiting law.
 
 On fixed compact patches the fixed graph \eqref{eq:3.1}, the ordinary isotropic calculus and the
 reference-ray comparison give, for a polynomial \(P\) of one sign's short paths,
@@ -577,36 +705,45 @@ opposite-sign symbols near time \(L\).
 \section{Coupling the endpoint laws}\label{sec:4}
 
 \subsection*{Choice of sequence}
-Fix \(M\) and suppose there are probability quantum limits \(\mu_i\) with \(h_{\mu_i}\le n/2+o(1)\). We
-may repeat a single limit. In dimension three we may include one additional fixed smooth compactly
-supported real test function \(F_0\). In that case pass to a vaguely convergent subsequence
-\(\mu_i\to\nu\), allowing a subprobability \(\nu\). For a repeated limit \(\nu=\mu\). Take the codes
-\(f_i\) of Section~\ref{sec:2} with error \(1/i\). Pass to a subsequence so that
+Suppose the entropy assertion of Theorem~\ref{gap} fails for every choice of
+positive constants. Take both constants tending to zero and pass to a fixed
+dimension. We have manifolds \(M_i\), defining sequences, vague limits \(\mu_i\)
+of mass tending to one, and normalizations \(\nu_i\) with
 \[
-                \int f_i\,d\mu_i\longrightarrow k\le n/2.
+              d_{*,i}\longrightarrow0,\qquad
+              h_{\nu_i}\le n/2+o(1).
 \]
-Choose compact cutoffs with \(\|1-\chi_i\|_{L^2(\mu_i)}\le1/i\). For each \(i\) take an eigenfunction
-far enough down the defining sequence for \(\mu_i\) that \eqref{eq:3.2}, \eqref{eq:3.4}, \eqref{eq:3.8},
-the short-time moment and translation estimates hold up to their stated bounds plus vanishing errors,
-testing the first \(i\) members of countable dense lists. We can and do require
-\(L_i=\log(1/h_i)\to\infty\) so rapidly that the logarithms of the coding constants, the numbers of
-charts and overlaps, and all needed fixed chart and norm constants are \(o(L_i)\). In particular upper
-bounds on the first two coordinate derivatives, inverse Lipschitz constants, inverse separations and
-amplitude bounds used below are \(h_i^{-o(1)}\). Require the smoothing remainders in \eqref{eq:3.3} to
-be \(O(h_i^2)\) after summing. All these choices are made separately at fixed \(i\) before passing to
-the diagonal. We henceforth suppress the index on \(h,L\).
+Use Lemma~\ref{code} for \(\nu_i\) with error \(1/i\) to get costs \(f_i\),
+all bounded by a common \(C\). In that lemma the packing constants \(K,J,C_0\)
+are fixed on the universal cover, and the block length can absorb the initial
+covering constant on each core. Pass to a subsequence with
+\(\int f_i\,d\nu_i\to k\le n/2\). Choose \(\chi_i\) so
+\(\|1-\chi_i\|_{L^2(\nu_i)}\le1/i\). Thus \(b_{\chi_i}\to0\).
 
-More precisely, the lists use rational times, shifts and polynomials. For the moments themselves one
-imposes the product, positivity and norm estimates, together with convergence of the first moments to
-within \(1/i\) of the prescribed values for \(\mu_i\). We extract convergence of the higher moments on
-the diagonal. All fixed constants in the path estimates that multiply a truncation error can be taken
-uniform for each fixed polynomial, since the paths have a common Lipschitz bound.
+For each \(i\), fix the charts and take one state far enough along the corresponding
+sequence for \eqref{eq:3.2}, \eqref{eq:3.4}, \eqref{eq:3.8} and the short-time
+estimates to hold up to their indicated bounds plus errors tending to zero.
+Use the first \(i\) tests from countable lists of rational times, shifts and
+polynomials for \(F=f_i\). For each fixed test the leading constants multiplying
+\(d_{*,i}\) and \(b_{\chi_i}\) are uniform, by the common bound on the paths and
+the cover norm estimates. Include the product and square-root tests for the norm bounds
+(with rational strict majorants), first moments, and the commutations in
+Section~\ref{sec:3.3}. Choose \(h_i\) so each of the finitely many remainder
+terms is at most \(1/i\) and the scaled residual is at most \(d_{*,i}+1/i\).
+Require also that \(L_i=\log(1/h_i)\to\infty\) so
+rapidly that the logarithms of all fixed coding, chart and norm constants,
+and of the numbers of charts and overlaps, are \(o(L_i)\). This includes
+box sizes, upper bounds on the first two coordinate derivatives, inverse
+Lipschitz constants, inverse separations and amplitude bounds below. Require the
+summed smoothing errors in \eqref{eq:3.3} to be \(O(h_i^2)\). These choices at
+fixed \(i\) precede the extraction of limiting laws. Suppress the index on \(h,L\).
 
-Let \(\alpha,\beta\) be subsequential limits of the laws of the forward and backward endpoint paths
-under \(|Z_+|^2,|Z_-|^2\) including the patch index in the integration. Both have mass one by
-\eqref{eq:3.2} and the choice of \(\chi_i\). The common compact path space \(\mathcal K\) uses the
-uniform bounds on the costs and the optional test. Denote the cost coordinates by \(A,B\), put \(a=A(1),
-b=B(1)\), and write \(A_0,B_0\) for any test coordinates. We have
+Let \(\alpha,\beta\) be subsequential limits of the laws of the two cost paths
+under \(|Z_+|^2,|Z_-|^2\), including the patch index in the integration. These are
+probabilities by \eqref{eq:3.2} and the choice of \(\chi_i\). They live on the
+same compact space \(\mathcal K\) of nondecreasing \(C\)-Lipschitz paths starting
+at zero. Denote their variables by \(A,B\) and put \(a=A(1), b=B(1)\).
+Proposition~\ref{one} gives
 \begin{equation}\label{eq:4.1}
 \int a\,d\alpha=\int b\,d\beta=k.
 \end{equation}
@@ -615,13 +752,12 @@ differentiable at zero almost surely. Indeed, by the Lipschitz bound and Fubini 
 every time. Stationary increments give the same probability of differentiability at each interior point,
 by taking difference quotients on an arbitrarily short common interval. By \eqref{eq:3.8} the short
 restrictions of the limiting laws agree with the two marginals of this common signed process, with the
-backward sign reversed. Hence the two short marginals have the same vector of right derivatives in this
-coupling. Write \(p=A'(0+), q=B'(0+)\) and, when present, \(p_0=A_0'(0+),q_0=B_0'(0+)\). In particular
+backward sign reversed. Hence the two short marginals have the same right derivative in this
+coupling. Write \(p=A'(0+), q=B'(0+)\), set equal to zero on
+the exceptional sets. Bounded convergence of difference quotients gives
 \begin{equation}\label{eq:4.2}
-p,q\ge0,\qquad \mathbb E p=\mathbb E q=k,\qquad
-      \mathbb E p_0=\mathbb E q_0=\int F_0\,d\nu
+            p,q\ge0,\qquad \mathbb E p=\mathbb E q=k.
 \end{equation}
-with the last identity when a test is present. These follow by bounded convergence of difference quotients.
 
 \subsection*{An operator relation on path space}
 Define a closed relation \(\mathcal R\subset\mathcal K^2\). A pair belongs to it when for every pair of
@@ -629,16 +765,16 @@ open neighborhoods \(U,V\) the norm
 \begin{equation}\label{eq:4.3}
 \|1_U(A_+)T\,1_V(A_-)\|
 \end{equation}
-has positive limsup along the diagonal. Here \(A_\sigma\) denotes the full vector of endpoint paths as a
+has positive limsup along the diagonal. Here \(A_\sigma\) denotes the endpoint path as a
 multiplication variable. Outside the relation there is a rectangle with norm tending to zero.
 
 \begin{lemma}[Weighted coupling]\label{match}
- For each continuous \(w\) with \(0\le w\le1\) on the bounded derivative range, there is a finite
+ For each continuous \(w\) with \(0\le w\le1\) on the bounded derivative range, there is a finite measure
 coupling supported on \(\mathcal R\) of
 \begin{equation}\label{eq:4.4}
-w(p,p_0)\,\alpha\quad\hbox{and}\quad w(q,q_0)\,\beta.
+w(p)\,\alpha\quad\hbox{and}\quad w(q)\,\beta.
 \end{equation}
-Omit unused variables everywhere. The same conclusion holds with \(1-w\).
+The same conclusion holds with \(1-w\).
 \end{lemma}
 
 \begin{proof}
@@ -685,7 +821,10 @@ constants in the norm reduction are \(h^{-o(1)}\), so the triangle inequality an
 parameters give one operator \eqref{eq:3.3} with norm at least \(h^{o(1)}\), on endpoint sets \(X,Y\)
 whose paths converge uniformly to the chosen paths. Throughout, lower bounds written \(h^{o(1)}\) mean
 \(\ge h^{e_i}\) for some \(e_i\downarrow0\), and upper losses \(h^{-o(1)}\) are interpreted analogously.
-Constants involved in a finite number of estimates can always be combined.
+
+We may subdivide the two separated boxes further so that each diameter is
+at most a tenth of their distance. This costs at most \(h^{-o(1)}\) pieces,
+so one pair of boxes still has the required norm.
 
 Let \(N_\ell\) denote covering number by balls of radius \(\ell\). Equation \eqref{eq:2.2} gives
 uniformly for \(0\le u\le v\le1\)
@@ -829,26 +968,21 @@ submatrix equal \(1/m\). Its norm and Hilbert--Schmidt norm both equal one. The 
 linear Fourier phase is constant. For our kernel it varies between parent cubes, and we now exploit this
 variation.
 
-Suppose that the chosen critical pair satisfies \(p,q>0\). We will use blocks of arbitrarily small fixed
-length \(d\), as in Section~\ref{sec:5}, for which
+Call a block \([r,r+d]\) \emph{admissible} if \(0<d<\min(r,1-r-d)\) and for
+some \(c_A,c_B>0\)
 \begin{equation}\label{eq:6.1}
-0<D_X<n,\qquad A(r+z)-A(r)\ge c_A z\quad (0\le z\le d)
+ A(r+z)-A(r)\ge c_A z,\qquad B(z)\ge c_B z
+                    \qquad(0\le z\le d).
 \end{equation}
-for some \(c_A>0\). Such blocks exist. The derivative of \(A\) is positive on a set of positive measure
-near 0, and by \eqref{eq:5.9} is less than \(n\) on a set of positive measure near 1. If it has
-intermediate values on a set of positive measure, start at a differentiability point of intermediate
-derivative and take \(d\) small. Otherwise the derivative takes just the two extreme values almost
-everywhere. There are density points of the positive set followed arbitrarily closely by density points
-of the zero set in some compact interior interval. Indeed join one point of the former type to a later
-point of the latter type by an arbitrarily fine chain of density points, using their full-measure union.
-Take \(r\) a differentiability point of derivative \(n\) in the first set and end just past the second
-point, choosing the chain among differentiability points. The increment is positive and less than
-\(nd\). The quotient in \eqref{eq:6.1} is bounded below near zero by differentiability and on the rest
-by monotonicity. Also
+Throughout this section assume \(p,q>0\) for our critical pair. Such a pair
+exists. Indeed in Lemma~\ref{match} take \(w(p)=p/C\). The mass is
+\(n/(2C)>0\) by \eqref{eq:4.2}, and both marginals give full weight to
+positive slopes. For any fixed admissible block we shall prove
 \begin{equation}\label{eq:6.2}
-B(z)\ge c_B z\quad(0\le z\le d)
+                   D_X=\frac{A(r+d)-A(r)}{d}\ge1 .
 \end{equation}
-for small enough \(d\), since \(q>0\). In particular \(A(z)\) has the analogous bound near zero.
+Here and below the definitions of \(s,t,\delta,D_Y\) are those of
+Section~\ref{sec:5.1}, with \(t=r+d\).
 
 \subsection{A family of small projections}\label{sec:6.1}
 
@@ -901,171 +1035,863 @@ In fact
 and \(n-D_Y=D_X\). The fixed anchors therefore translate the projection. The inverse matrix costs a
 subpower factor. The size lower bound uses the product ball probability bound from \eqref{eq:5.3}.
 
-The whole set has \(N_\delta(E)=\delta^{-2D_X+o(1)}\), and
-\begin{equation}\label{eq:6.5}
-N_\delta(E\cap B(w,\ell))
-       \le \delta^{-o(1)}\,\ell^{2c_A}\,N_\delta(E),
-                     \qquad \delta\le\ell\le1.
+We record the information about the two factors and the parameters separately.
+Each factor has covering number \(\le\delta^{-D_X-o(1)}\), and its probability
+satisfies
+\begin{equation}\label{localmass}
+ \mu_P(B(w,h^z))\le h^{A(r+z)-A(r)-o(1)}
+                   \le h^{-o(1)}(h^z)^{c_A}\qquad (0\le z\le d)
 \end{equation}
-Indeed write \(\ell=h^z\) with \(0\le z\le d\). Apply \eqref{eq:5.1} inside each ball of physical radius
-\(h^{r+z}\) down to \(h^t\), then \eqref{eq:6.1}. The lower bound for the whole set uses \eqref{eq:5.3}.
-Constant rescaling puts \(E\) in the unit ball without changing any exponent.
-
-\subsection{Discretized projections}\label{sec:6.2}
-
-We use He's discretized projection theorem \cite[Theorem~1]{He}, extending Bourgain's planar theorem
-\cite[Theorem~5]{B}. We spell out the quantifiers because the set \(E_y\) can vary with \(y\).
-
-For \(0<D<n\), suppose \(E\) in a bounded ball in \(\mathbb R^{2n}\) has covering number
-\(\delta^{-2D+o(1)}\) and satisfies \eqref{eq:6.5} with any fixed positive exponent. Let \(\omega\) be a
-probability on \(n\)-planes \(V\) such that, for every \(n\)-plane \(W\),
-\begin{equation}\label{eq:6.6}
-\omega\{V:|\det(\operatorname{proj}_V|_W)|\le\ell\}
-                     \le \delta^{-o(1)}\ell^\kappa
-             \quad(\delta\le\ell\le1)
+by \eqref{eq:5.2} and the retention threshold. The same holds for \(P'\).
+In \eqref{eq:6.4} we have the stronger information
+\((\mu_P\times\mu_{P'})(E_y)\ge\delta^{o(1)}\).
+Normalize the selected \(Q\)-law to mass one, and denote the law of \(y_Q\)
+by \(\omega\). Moving an endpoint to its center costs \(O(h^s)\), so
+\begin{equation}\label{centermass}
+       \omega(B(w,h^z))\le h^{B(z)-o(1)}
+                      \le h^{-o(1)}(h^z)^{c_B}\qquad (0\le z\le d).
 \end{equation}
-for some fixed \(\kappa>0\), with determinants computed in orthonormal bases. Then for some
-\(\epsilon>0\) and all sufficiently small \(\delta\), a set of directions of probability at least
-\(1-\delta^\epsilon\) satisfies
-\[
- N_\delta(\operatorname{proj}_V E')\ge\delta^{-D-\epsilon}
- \quad\text{for every }E'\subset E
- \text{ with } N_\delta(E')\ge\delta^\epsilon N_\delta(E).
-\]
-Indeed, take ambient dimension \(2n\), projection dimension \(n\), set exponent \(2D\) and a positive
-common nonconcentration exponent smaller than the two available exponents. The angle determinant in
-\cite{He} against \(W^\perp\) is exactly the absolute determinant in \eqref{eq:6.6}, by completing an
-orthonormal basis of \(W\). The hypotheses there allow a factor \(\delta^{-\epsilon}\) in both
-nonconcentration bounds and require \(N_\delta(E)\ge\delta^{-2D+\epsilon}\). Our subpower losses satisfy
-these requirements. Thus \eqref{eq:6.4} for every direction in a full-measure family is impossible when
-\(D=D_X\).
+Here \(s>d\) and the restriction costs a subpower factor.
 
-Let \(\mathcal Q\) be the selected family in Section~\ref{sec:6.1} and put
-\[
- Y_* =Y\cap\bigcup_{Q\in\mathcal Q}Q,\qquad
- \widetilde m_Y=\frac{1_{Y_*}m_Y}{m_Y(Y_*)},\qquad
- c_Y(y)=y_Q\quad(y\in Y_*\cap Q).
-\]
-Cubes are taken half-open. Since \(m_Y(Y_*)\ge h^{o(1)}\), restriction costs only a subpower factor in
-\eqref{eq:5.2}. The law of centers is \((c_Y)_*\widetilde m_Y\). Moving to a center costs \(O(h^s)\), so
-this law satisfies the same ball estimates down to \(h^d\), as \(s>d\). We take \(\omega\) to be its
-image by \(y\mapsto V_y=(\ker\pi_y)^\perp\). The nonzero singular values of \(\pi_y\) are at least 1 and
-at most \(h^{-o(1)}\). In particular \eqref{eq:6.4} is also an upper bound for projection onto \(V_y\).
-It remains to check \eqref{eq:6.6}.
-
-\subsection{The gap on a surface}\label{sec:6.3}
-
-For \(n=1\),
+Identify the boundary with \(\mathbb F=\mathbb R\) or \(\mathbb C\) according as
+\(n=1\) or \(2\). In the plane \(K(x,y)\) acts by
+\(v\mapsto c\bar v/\overline{x-y}^{\,2}\). Thus in both cases \(R_y\) acts by
+multiplication by
 \begin{equation}\label{eq:6.7}
-R_y=\left(\frac{x-y}{x'-y}\right)^2.
+                 \lambda(y)=\left(\frac{x-y}{x'-y}\right)^2 .
 \end{equation}
-On the separated intervals this is monotone and \(R_y^\prime=2(x-y)(x-x^\prime)/(x^\prime-y)^3\) has
-magnitude at least \(h^{o(1)}\), since \(|x-x'|\ge h^{o(1)}\). The row direction has speed
-\(|R'_y|/(1+R_y^2)\), with the same lower bound. A determinant sublevel of size \(\ell\) thus pulls back
-into a bounded number of intervals of length at most \(h^{-o(1)}\ell\). For \(\ell=h^z,\ 0\le z\le d\),
-\eqref{eq:5.2} and \eqref{eq:6.2} bound their probability by \(h^{-o(1)}\ell^{c_B}\). This is
-\eqref{eq:6.6}, contradicting \eqref{eq:6.4}.
+Its modulus is bounded above and away from zero by fixed constants by our box
+choice. Its law has ball masses at most \(\delta^{-o(1)}\ell^{c_B}\) for
+\(\delta\le\ell\le1\). Indeed taking square roots costs at most two balls
+of comparable radius, and for \(J(y)=(x-y)/(x'-y)\),
+\[
+ |J(y)-J(y')|=\frac{|x-x'|\,|y-y'|}{|x'-y|\,|x'-y'|}.
+\]
+Use \(|x-x'|\ge h^{o(1)}\) and \eqref{centermass}. In particular when \(B(z)=z\)
+we have exponent one.
 
-To prove the first assertion of Theorem~\ref{surf}, take \(w(p)=p/C\) in \eqref{eq:4.4}. Its mass is
-\(1/(2C)>0\) by \eqref{eq:4.1}--\eqref{eq:4.2}, and the coupling has \(p,q>0\) almost everywhere. This
-supplies precisely the ruled-out critical pair. The argument used a sequence of possibly different
-probability limits with entropies at most \(1/2+o(1)\). Its impossibility proves the asserted uniform
-gap for the fixed surface, without passing entropy through a weak limit of the \(\mu_i\)'s.
+\subsection{From blocks to full paths}
 
-\section{The determinant condition in boundary dimension two}\label{sec:7}
+Proposition~\ref{scalar} below applied to these two factors and the slope law
+gives \eqref{eq:6.2}. We first explain why this local assertion suffices.
 
-Identify \(\mathbb R^2\) with \(\mathbb C\). The matrix \(K(x,y)\) in \eqref{eq:5.4} acts by \(v\mapsto
-c\,\bar v/\overline{x-y}^{\,2}\). Thus \(R_y\) is complex multiplication by the same expression
-\eqref{eq:6.7}, now denoted \(\lambda(y)\). It is a smooth local diffeomorphism with inverse derivative
-bounded by \(h^{-o(1)}\) on the separated boxes. Its first two derivatives are bounded by \(h^{-o(1)}\).
-We can make the same assertions in the original endpoint coordinate \(b\), writing \(y=y(b)\) for a
-chart change. Preimages of balls of radius \(\ell\) can be covered by at most a bounded number of balls
-of radius \(h^{-o(1)}\ell\), by taking the two square roots away from zero and inverting the M\"obius
-map. Subpower enlargements throughout cost only subpower covering factors.
+\begin{lemma}\label{linear}
+In boundary dimension one there is no such critical pair. In boundary dimension
+two any such pair has \(A(t)=B(t)=t\) throughout \([0,1]\).
+\end{lemma}
+\begin{proof}
+We claim \(A'\ge1\) almost everywhere. Otherwise take an interior differentiability
+point \(t\) with \(A'(t)<1\). Let \(r_*\) be the supremum of the differentiability
+points in \((0,t)\) with positive derivative. There are such points since
+\(p>0\). If \(r_*=t\), take these points \(r\uparrow t\). The mean increment
+on \([r,t]\) tends to \(A'(t)\). If \(r_*<t\), the function is constant on
+\([r_*,t]\) by absolute continuity. Fix an endpoint just to the right of
+\(r_*\) in this interval and let the starting points approach \(r_*\).
+The mean increment now tends to zero. In either case the length can be made
+small enough for the interior constraint and the lower bound for \(B\) in
+\eqref{eq:6.1}, since \(q>0\). At each chosen start the positive derivative
+bounds the forward difference quotient below near zero, and monotonicity
+bounds it below on the rest of that block. This contradicts \eqref{eq:6.2}.
 
-The issue is visible already when \(x,x',y\) lie on the real line. Then \(\lambda(y)\) is real and
-\(\pi_y\) maps the real plane \(\mathbb R\times\mathbb R\subset\mathbb C^2\) into one real line.
-Positive dimension of the parameter distribution by itself cannot imply \eqref{eq:6.6}.
-For an orthonormal basis \((u_1,v_1),(u_2,v_2)\) of a real test plane \(W\subset\mathbb C^2\),
-\begin{equation}\label{eq:7.1}
-\begin{aligned}\det(\pi_y|_W)
-    &=\operatorname{Im}\big(\overline{u_1-\lambda v_1}(u_2-\lambda v_2)\big)
-    \\ &= a_0+a_1\operatorname{Re}\lambda+a_2\operatorname{Im}\lambda+a_3|\lambda|^2.
-  \end{aligned}
+Apply the argument to the adjoint, interchanging the two paths (a change of
+phase sign has no effect on the estimates). Then \(B'\ge1\) almost everywhere
+as well. Since \(A(1)+B(1)=n\), the assertions follow.
+\end{proof}
+
+\section{Small projections with real or complex slopes}\label{sec:7}
+
+The following form of scalar expansion separates two issues. One dimension of
+growth is compulsory even over \(\mathbb C\). A second dimension is available
+unless the slopes are close to a real line through zero. We give a qualitative
+version of the graph and elimination arguments of \cite[Sections~3 and~5]{OSW}
+and \cite[Sections~4 and~5]{WP}. All losses are along a sequence \(\delta\to0\).
+
+\begin{proposition}\label{scalar}
+Let \(\mathbb F=\mathbb R\) or \(\mathbb C\), \(n=\dim_{\mathbb R}\mathbb F\),
+and \(M_*=\delta^{-D}\) for fixed \(D>0\).
+Let two probabilities in a fixed bounded ball in \(\mathbb F\) have supports
+of covering number at most \(\delta^{-o(1)}M_*\) at scale \(\delta\) and
+ball masses at this scale at most \(\delta^{-o(1)}/M_*\). Let a finitely
+supported parameter law give slopes \(\lambda\) in a fixed annulus about zero.
+Assume each of the three laws (including the slope law) gives balls of radius
+\(\ell\in[\delta,1]\) mass at most \(\delta^{-o(1)}\ell^\kappa\) for some
+fixed \(0<\kappa\le1\). For each parameter suppose a set of product probability
+at least \(\delta^{o(1)}\) projects under \((u,v)\mapsto u-\lambda v\)
+into at most \(\delta^{-o(1)}M_*\) balls of radius \(\delta\), uniformly.
+Then \(D\ge1\). If \(n=2\) and \(D=1\), for some slope \(\lambda_0\) a set of
+parameters of probability at least \(\delta^{o(1)}\) satisfies
+\begin{equation}\label{nearreals}
+             |\operatorname{Im}(\lambda/\lambda_0)|\le\delta^{1/3}.
 \end{equation}
-There is a uniform lower bound on the coefficient norm. Indeed let \(U\) be the real \(4\times2\) matrix
-with the indicated columns. With \([u,v]=\operatorname{Im}(\bar u v)\), the coefficients are
-\[
- \begin{aligned}
- &a_0=[u_1,u_2],\quad a_3=[v_1,v_2],\\
- &a_1=-[v_1,u_2]-[u_1,v_2],\qquad
- a_2=v_1\cdot u_2-u_1\cdot v_2.
- \end{aligned}
-\]
-Expanding the Gram determinant gives
-\[
-  1=\det(U^T U)=(a_0-a_3)^2+a_1^2+a_2^2
-       \le 2\sum_{j=0}^3 a_j^2.
-\]
-Since \(\pi_y\pi_y^T=(1+|\lambda|^2)I_2\), the absolute determinant for orthogonal projection is the
-modulus of \eqref{eq:7.1} divided by \(1+|\lambda|^2\).
+\end{proposition}
 
-\subsection*{Reduction to strips}
-We estimate the probability of the sublevel set in \eqref{eq:6.6} under the restricted parent law of
-Section~\ref{sec:6.2}. Write \(\ell=h^z\), \(0<z\le d\), and denote the polynomial in \eqref{eq:7.1} by
-\(P\). At centers with \(|P|\le h^{-o(1)}\ell\) and \(|\nabla P|\le\ell^{1/4}\) in the
-\(\lambda\)-plane, either \(\ell\) is subpower in \(h\), or the quadratic coefficient has magnitude at
-least \(h^{o(1)}\). Indeed
-\[
-  1\lesssim \|(a_0,a_1,a_2,a_3)\|
-  \lesssim (1+|\lambda|)^2 (|P|+|\nabla P|+|a_3|),
-\]
-as follows by Taylor expansion back to the origin. Here \(|\lambda|\le h^{-o(1)}\). In the latter case
-these centers lie in a ball about the critical point of radius \(h^{-o(1)}\ell^{1/4}\) in that plane.
-Their probability is at most \(h^{-o(1)}\ell^{c_B/4}\) by \eqref{eq:5.2}, \eqref{eq:6.2} and the inverse
-cover estimate.
+\subsection{One set for many slopes}
 
-For the other centers divide the original \(b\) coordinates into a bounded-overlap cover by balls of radius
+Replace each factor by centers of occupied grid cells of side \(\delta\),
+keeping their probabilities. The image covers change by only a fixed factor.
+Discard cells of mass below \(\delta^{o(1)}/M_*\), choosing the threshold
+so small that each factor loses less than a quarter of the uniform lower
+bound on the specified product probabilities. This is possible by the
+bound on the number of cells.
+Join two cells for a parameter if their product meets its specified set.
+Writing \(M=M_*\) locally, choose \(K=\delta^{-o(1)}\to\infty\) large
+enough that there are at most \(KM\) vertices per side, every graph has
+at least \(M^2/K\) edges and their differences \(u-\lambda v\) take at most
+\(KM\) covering balls. The edge count follows from the maximum cell masses.
+
+Call an edge popular if present with probability at least \(K^{-4}\).
+Unpopular edges contribute at most \(M^2/K^2\) in expectation. Fix a pivot
+\(\lambda_0\) with at least \(M^2/(2K)\) popular edges. In this graph of
+popular edges delete rows of degree below \(M/K^3\). At least \(M^2/(3K)\)
+edges remain. Call an ordered row pair bad if it has fewer than \(M/K^{40}\)
+common columns. The sum over columns of the numbers of bad pairs in their
+neighborhoods is at most \(M^3/K^{38}\). At least \(M/(4K^2)\) columns
+have degree at least \(M/K^3\). Hence one such neighborhood \(U_1\) has at
+most \(M^2/K^{30}\) bad pairs. Remove from it rows with more than \(M/K^{10}\)
+bad partners in \(U_1\), losing at most \(M/K^{20}\) rows, to obtain \(U\).
+Let \(V\) consist of columns with at least \(M/K^9\) neighbors in \(U_1\).
+There were at least \(M^2/K^6\) edges out of \(U_1\), so at least \(M^2/K^8\)
+remain in \(U\times V\). In particular both sets have size
+\(M\delta^{o(1)}\) up to subpower factors.
+
+Each \(u\in U,v\in V\) is joined by at least \(M^2/(2K^{49})\) three-edge
+walks \(u,v_1,u_1,v\) in the pivot graph. Indeed at least \(M/(2K^9)\)
+neighbors of \(v\) are good partners of \(u\) in \(U_1\). The alternating sum
+of the three edge differences is \(u-\lambda_0 v\). For a separated list of
+these outputs fix one witness per output. A triple of covering balls allows
+only boundedly many outputs and, given the witness, boundedly many walks by
+the first and last balls and grid spacing. Thus
 \[
-                    \ell^{2/5}=h^{u},\qquad u=2z/5.
+ N_\delta(U-\lambda_0 V)\le \delta^{-o(1)}M,\qquad
+ N_\delta(U-U)\le \delta^{-o(1)}M .
 \]
-In each ball containing a remaining center expand \(P(\lambda(y(b)))\) at one of these centers. The
-gradient has magnitude at least \(h^{o(1)}\ell^{1/4}\), the second derivatives are at most
-\(h^{-o(1)}\), and the sublevel inside is contained in a strip of width
-\begin{equation}\label{eq:7.2}
-h^{-o(1)}(\ell+\ell^{4/5})/\ell^{1/4}
-               \le h^{-o(1)}\ell^{1/2}=h^{v-o(1)},\qquad v=z/2.
+The second bound uses the covering triangle inequality through \(\lambda_0 V\).
+
+By popularity, graphs with at least \(M^2/(2K^{12})\) edges in \(U\times V\)
+have probability at least \(1/(2K^{14})\). Let \(Z\) be their ratios
+\(z=\lambda/\lambda_0\), carrying the conditional law. For \(u,v\in U\)
+and any such edge \((a,b)\), write
+\[
+ u-zv=(a-\lambda b)-(a-u)-z(v-\lambda_0 b).
+\]
+Count triples of covering balls as before, now recovering the edge from the
+last two balls once the witness is fixed. Dividing by the edge count gives
+\begin{equation}\label{small-diff}
+             N_\delta(U-zU)\le\delta^{-o(1)}M\qquad(z\in Z\cup\{1\}).
 \end{equation}
-The strips also cover the endpoints of \(Y_*\) in the corresponding \(Q\)'s, allowing an enlargement by
-their diameters \(h^{s-o(1)}\). The number of starting balls meeting these points is at most
-\(h^{-B(u)-o(1)}\) by \eqref{eq:5.1} in the backward chart, since centers lie within \(h^{s-o(1)}\) of
-the set. The chart changes can be taken on slightly extended boxes, with inverse distance to their edges
-bounded by \(h^{-o(1)}\). To check uniformity of these assertions and the following bounds in \(\ell\),
-one may test them on an arbitrary sequence \(z_i\in[0,d]\), pass to a limit of \(z_i\), and use the
-trivial probability bound when the limit is zero.
+The law on \(Z\) retains its ball bound. So does the uniform law on \(U\):
+the number of occupied cells in a ball of radius \(\ell\) is bounded by
+\(\delta^{-o(1)}M\ell^\kappa\) by the initial lower cutoff on cell mass.
 
-\subsection*{Initial slopes at the threshold}
-If \(q>1\) and \(p>0\), choose the interval in \eqref{eq:6.1} with \(d\) so small that
-\(B(v)-B(u)\ge(1+\gamma)(v-u)\) for some \(\gamma>0\) and all the above \(u,v\). This uses
-\(B(z)=qz+o(z)\) at zero and the fixed ratio \(u/v=4/5\). Each strip takes at most \(h^{-(v-u)-o(1)}\)
-balls of radius \(h^v\). Equation \eqref{eq:5.2} bounds the total probability by
-\[
-               h^{B(v)-B(u)-(v-u)-o(1)}
-                           \le h^{-o(1)}\ell^{\gamma/10}.
-\]
-Together with the critical-point estimate, this proves \eqref{eq:6.6}, again impossible. For the
-diagonal sequence with \(k=1\), apply \eqref{eq:4.4} with \(w(p)=(p-1)_+/C\). If it had positive mass it
-would give exactly such a pair, with \(p,q>1\). Hence \(p,q\le1\) almost surely under their respective
-marginals, and \eqref{eq:4.2} yields
-\begin{equation}\label{eq:7.3}
-p=q=1\quad\text{almost surely}.
+\subsection{From differences to polynomials}
+
+We detail the covering facts used here. With \(N=N_\delta\), for bounded
+nonempty sets and a fixed number of summands,
+\begin{equation}\label{covering}
+\begin{split}
+ N(A-C)&\lesssim N(A-B)N(B-C)/N(B),\\
+ N(B_1+\cdots+B_j)&\lesssim_j N(A)
+     \left(\max_i N(A+B_i)/N(A)\right)^j .
+\end{split}
 \end{equation}
-This identity concerns derivatives at the common time origin. It does not identify the entropies of the
-ergodic components. To handle \eqref{eq:7.3} we need a better strip count when the paths are atypical
-for geodesic planes.
+Round to the \(\delta\)-grid. Rounding a fixed sum changes its covering
+number by bounded factors, so it suffices to count finite sets. For the first
+bound fix representatives of differences and insert each intermediate \(b\).
+For the second set \(B=\bigcup_i B_i\) and minimize
+\(\gamma=|A'+B|/|A'|\) over nonempty \(A'\subset A\). Then
+\(|A'+B+C|\le\gamma|A'+C|\) for finite \(C\). Add translates \(A'+c\)
+successively. If \(E+c\) is the part already present, then \(E+B+c\) is
+already present among the enlarged translates. Minimality gives an increase
+of at most \(\gamma(|A'|-|E|)\). Iterate with \(C=(i-1)B\) and use
+\(\gamma\le j\max_i|A+B_i|/|A|\). This proves \eqref{covering}.
 
-\section{A line count from homogeneous dynamics}\label{sec:8}
+Thicken \(Z\) by closed \(\delta\)-balls to \(Z^+\), convolving its law with
+normalized ball volume. The bound \eqref{small-diff} persists by boundedness
+of \(U\). The new law \(\sigma\) has
+\(\sigma(B(w,r))\le\delta^{-o(1)}r^\kappa\) for all \(r>0\), using the
+additional factor \((r/\delta)^n\) below \(\delta\). Maximize
+\(\sigma(B(w,r))/r^{\kappa/2}\) over closed balls. The ratio vanishes at
+both ends of the radius range, and upper semicontinuity gives a maximizer.
+Its value is bounded below by a fixed constant, so \(r\ge\delta^{o(1)}\).
+The support of the restricted probability contains two points \(z_0,z_1\)
+separated by at least \(r/2\), by maximality. Subtract \(z_0\) and divide by
+\(b=z_1-z_0\). The resulting compact support \(T_0\) lies in the ball of
+radius four and its law has ball masses at most \((2\ell)^{\kappa/2}\) at
+every radius \(\ell\).
 
+For any fixed number of scalars \(t_i\), each an integer polynomial of
+bounded degree and bounded coefficient sum in elements of
+\(T_0\cup Z\cup\{1\}\), we have
+\begin{equation}\label{polycover}
+                N_\delta\Big(\sum_i t_iU\Big)\le\delta^{-o(1)}M .
+\end{equation}
+Indeed first take products of elements of \(Z^+\cup\{1\}\).
+In the first inequality of \eqref{covering} insert successive partial products
+times \(U\). Each partial product has modulus bounded above and below at fixed
+degree, so \eqref{small-diff} extends to those products. The second inequality
+with auxiliary set \(U\) and two copies of \(-U\) bounds \(N(U+U)\).
+The triangle inequality through \(-U\) therefore also bounds \(N(U+tU)\)
+for each such product \(t\). Clear all denominators by a common power of
+\(b\), expand, and use independent copies of \(U\) for the signed monomials
+to enlarge the sum. The second inequality of \eqref{covering} applies
+again. Undoing the common dilation costs a subpower factor as
+\(|b|\ge\delta^{o(1)}\).
+
+\subsection{Eliminating free coefficients}
+
+We use volume in \(\mathbb F\), of real dimension \(n\). Some fixed number
+\(k\) of copies of \(T_0\) has a projection \(\sum_{j=1}^k v_j T_0\) of
+volume bounded below by a positive constant, with \(|v_j|\le1\).
+Indeed take \(k\kappa/2>n\). The maximum coordinate difference \(R\)
+of two independent product samples satisfies
+\(\Pr(R\le s)\le (2s)^{k\kappa/2}\), so \(\mathbb E R^{-n}\) is bounded.
+Take independent coefficients uniform in the unit ball. Varying just a
+coefficient at a largest difference bounds the mean probability of
+projected distance at most \(s\) by \(C s^n\). By Fatou's lemma there is one
+choice with this bound, up to a fixed factor, along a sequence \(s\to0\).
+For a probability with this close-pair bound, Cauchy--Schwarz on cubes of
+diameter \(s\) gives at least \(c s^{-n}\) occupied cubes. The neighborhoods
+of the compact image therefore have volume bounded below, proving the claim.
+
+Suppose \(k>n\) coefficients remain, with
+\(\sum v_j T\) of volume at least \(c>0\), where \(T\) is a compact set of
+polynomials as in \eqref{polycover}, bounded by \(W\ge1\).
+Translate \(T^k\) by vectors \(10W p\) with
+\(p\in\{0,\ldots,H\}^k\), taking \(W,H\) fixed integers. Two images
+intersect for \(H\) sufficiently large: the sum of volumes is at least
+\(c(H+1)^k\) in a ball of volume \(O_{k,W}(H^n)\).
+Their difference gives a vector \(w\) in the kernel with some
+\(|w_k|\ge1\) after permuting coordinates. For \(x\in T^k\),
+\begin{equation}\label{elim}
+ w_k\sum_j v_j x_j=\sum_{j<k}v_j(w_kx_j-w_jx_k).
+\end{equation}
+Enlarge \(T\) to include all new entries, still compact and of bounded
+polynomial complexity. The image with one fewer coefficient has volume
+at least \(c\). Iteration leaves \(n\) coefficients.
+
+When \(n=2\), let \(\Delta\) be the largest absolute imaginary part of a
+generator in \(Z\cup T_0\cup\{1\}\), attained at \(z_*\). Every entry of
+the current \(T\) has imaginary part at most \(W\Delta\) on increasing
+the fixed integer \(W\), by expansion of products. If \(\Delta>0\), use
+the three integer indices \(0\le p,q,r\le H\) in translations
+\[
+                      10W(p+qz_*,r).
+\]
+The same volume comparison gives two intersecting images. If the \(q\)'s
+differ, the first coordinates differ in imaginary part by at least
+\(8W\Delta\). Otherwise a real coordinate differs by at least \(8W\).
+Taking \(W\) large enough and using \eqref{elim} leaves a one-coefficient
+image of area at least \(c\Delta^2\). All bounds on polynomial complexity
+are independent of \(\delta\), including in this last step.
+
+\begin{proof}[Conclusion of the proof of Proposition~\ref{scalar}]
+Let \(\Omega=\sum_{j=1}^l v_jT\) be either image just constructed, of
+positive volume. Repeat the close-pair argument at scale \(\delta\) with
+independent uniform coefficients in \(\Omega\) and a fixed number \(k'\)
+of copies of \(U\), where \(k'\kappa>n\). Here
+\(\mathbb E\max(R,\delta)^{-n}\le\delta^{-o(1)}\) by the ball bound
+on \(U\), integrating from \(\delta\) to one. Varying a coefficient at
+a largest difference and using the trivial bound for \(R<\delta\) gives
+mean close-pair probability at most
+\(\delta^{n-o(1)}/|\Omega|\). Thus some coefficients \(a_i\in\Omega\)
+satisfy
+\[
+ |\Omega|\delta^{-n+o(1)}\le
+ N_\delta\Big(\sum_i a_i U\Big)\le \delta^{-o(1)}M^l .
+\]
+For the upper bound write \(a_i=\sum_j v_j t_{ij}\), separate the \(l\)
+sums, and apply \eqref{polycover}. Taking \(l=n\) gives \(D\ge1\).
+For \(n=2,D=1\), the last elimination with \(l=1\) gives
+\(\Delta^2\le\delta^{1-o(1)}\) if \(\Delta>0\). This proves
+\eqref{nearreals} on the retained parameters, including the case \(\Delta=0\).
+\end{proof}
+
+\section{The remaining dimension on a circle}\label{sec:8}
+
+It remains to rule out \(n=2\), \(A(t)=B(t)=t\). We follow the geometric
+strategy of \cite[Sections~7--9]{WP}. The exact linear profiles give a
+short way to find the local lines: the parameter law itself now has a
+one-dimensional ball bound, so we can count collisions directly.
+
+\subsection{Restriction and a common circle}
+
+For the rest of the proof use the probability spaces at the end of the
+opening part of Section~\ref{sec:5}. In particular for \(h\le R\le1\),
+\begin{equation}\label{onegrowth}
+ N_R(X)\le h^{-o(1)}R^{-1},\qquad
+ m_X(B(z,R))\le h^{-o(1)}R ,
+\end{equation}
+and likewise for \(Y\). These bounds persist on restriction to subsets of
+probability at least \(h^{o(1)}\) and renormalization. We retain a bilinear
+integral
+\begin{equation}\label{bilinear}
+ \left|\iint f(x)g(y)e^{i\Phi(x,y)/h}a_h(x,y)\,dm_X(x)\,dm_Y(y)\right|
+                    \ge h^{o(1)},\qquad |f|,|g|\le1 .
+\end{equation}
+Indeed the kernel has modulus at most \(h^{-o(1)}\). A normalized singular
+pair for a singular value at least \(h^{o(1)}\) therefore has both sup norms
+at most \(h^{-o(1)}\), by its two singular vector equations. Rescale the
+vectors. Conversely \eqref{bilinear} implies the norm lower bound used in
+Sections~\ref{sec:5.1} and~\ref{sec:6}, which use only the covering and mass
+bounds and the phase and amplitude estimates. For linear profiles the local
+covering bound \eqref{eq:5.1} is also retained under restriction, directly
+by inclusion.
+
+We can prepare either side, say \(Y\), for further restriction. Rotate the
+integral to have real part \(b\ge h^{o(1)}\). Keep just those \(y\) where the
+real part after integrating in \(x\), including \(g(y)\), is at least \(b/2\).
+This set has probability at least \(h^{o(1)}\), and every further subset
+of it of subpower mass retains \eqref{bilinear}. We prepare the other side
+afresh whenever we switch sides.
+
+\begin{lemma}\label{common}
+After restrictions preserving \eqref{bilinear} and a common M\"obius change
+of coordinates, the sets are in separated boxes as before and satisfy
+\begin{equation}\label{straight}
+           |\operatorname{Im}x|, |\operatorname{Im}y|\le h^{1/50}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+First prepare \(Y\) as above. The following geometric extraction works in
+any current configuration. Apply Section~\ref{sec:6.1} with
+\(r=1/4,d=1/8\) and Proposition~\ref{scalar}. For a set of centers of
+probability at least \(h^{o(1)}\),
+\[
+   \left|\operatorname{Im}\big[(J(y)/J(y_0))^2\big]\right|
+                       \le h^{1/24},
+\]
+where \(y_0\) supplies
+the pivot. Since the quotient has modulus comparable to one, it is within
+\(O(h^{1/24})\) of one of the coordinate axes. Keep the more frequent axis.
+Its inverse image is a generalized circle through \(x_P,x_{P'}\).
+The inverse map costs \(h^{-o(1)}\): at the centers
+\(|J(y)-1|=|x_P-x_{P'}|/|x_{P'}-y|\ge h^{o(1)}\), so moving to the axis
+does not approach the pole. Returning from centers to points, we obtain a
+circle \(C\) on the Riemann sphere within \(h^{1/32}\) of a subset of \(Y\)
+of mass at least \(h^{o(1)}\), and within \(O(h^{1/4})\) of a point of \(X\).
+Distances here may be taken in the Euclidean metric of the unit sphere.
+Stereographic projection on our boxes distorts distances by at most
+\(h^{-o(1)}\).
+
+Restrict the prepared \(Y\) to that neighborhood of \(C\). Now
+prepare \(X\). If points farther than \(h^{1/40}\) from \(C\) have at least
+half the prepared mass, restrict to them and repeat the preceding construction
+in the same order of variables. We get \(C'\) close to a far point of \(X\),
+and three points of \(Y\) within \(h^{1/32}\) of both circles with mutual
+distances at least \(h^{o(1)}\). The three points exist by \eqref{onegrowth},
+choosing the separation sufficiently small compared with the retained mass.
+Their triangle has area at least \(h^{o(1)}\) by the circumradius formula,
+since its circumradius is at most one. Thus the normals of the two circle
+planes agree up to sign and \(O(h^{1/32-o(1)})\): their scalar products
+with both difference vectors are \(O(h^{1/32})\), and the smaller nonzero
+singular value of the difference matrix is at least \(h^{o(1)}\).
+Their offsets agree to the same accuracy. Both radii are at least
+\(h^{o(1)}\) by separation, so the circles have Hausdorff distance at most
+\(h^{1/32-o(1)}\), contradicting the far point. Keep the near points of \(X\).
+
+Choose a pole on \(C\) at distance at least \(h^{o(1)}\) from both boxes.
+For example, two points of \(C\) close to the respective boxes have
+mutual distance at least \(h^{o(1)}\). If necessary first subdivide the
+boxes at a sufficiently small subpower scale and keep a pair contributing
+at least \(h^{o(1)}\) to \eqref{bilinear}; the radius of \(C\) is unchanged.
+Rotate the sphere and project from the pole, then use a Euclidean isometry
+to take the resulting line to the real axis. The map and inverse have
+derivatives through order two bounded by \(h^{-o(1)}\) on the relevant
+patches. This gives \eqref{straight}. A M\"obius map changes \(\log|x-y|\)
+by separated terms, absorbed into \(f,g\). Push forward the probabilities
+and compose the amplitude with the inverse. All covering bounds persist up
+to subpower factors. Subdivide once more if needed to restore the relative
+box sizes. At either subdivision use the triangle inequality on the integral;
+the kernel bound ensures that each retained marginal has subpower mass.
+\end{proof}
+
+\subsection{A line in a parent cube}
+
+Fix \(d=1/128\) and \(d<r\le1/2\).
+Recall \(\delta=h^d\). For any configuration now under consideration the
+argument of Section~\ref{sec:6.1} gives two parents and a slope law as in
+\eqref{eq:6.7}. The centers differ from the sets by \(O(h^r)\) and
+\(O(h^s)\). Thus \(|\operatorname{Im}\lambda|\le\delta\) for small \(h\) by
+\eqref{straight} and separation. Write \(\alpha,\beta\) locally for the two
+conditional laws in normalized forward cubes. They and the slope law have
+ball masses at most \(h^{-o(1)}\ell\) for \(\delta\le\ell\le1\), by
+\eqref{localmass} and \eqref{centermass}.
+
+\begin{lemma}\label{strip}
+In one retained forward parent a strip of normalized width \(\delta^{1/2}\)
+carries conditional probability at least \(h^{o(1)}\).
+\end{lemma}
+\begin{proof}
+Draw \(u,\tilde u\) from \(\alpha\) and \(v,\tilde v\) from \(\beta\),
+independently of each other and of the slope. For each parameter a set
+of product probability \(\ge h^{o(1)}\) projects into at most
+\(\delta^{-1}h^{-o(1)}\) balls of radius \(\delta\).
+Assign the projected points to these balls and apply Cauchy--Schwarz to
+their masses. With \(U=u-\tilde u\), \(V=v-\tilde v\), this gives
+\begin{equation}\label{collision}
+             \Pr(|U-\lambda V|\le 2\delta)\ge\delta h^{o(1)} .
+\end{equation}
+On a dyadic range \(R/2<|V|\le R\), \(R\ge\delta\), we need
+\(|U|\le CR\). The two restrictions cost at most \(h^{-o(1)}R^2\) in
+probability. For fixed differences the slope condition costs at most
+\(h^{-o(1)}\delta/R\). The range \(|V|\le\delta\) contributes at most
+\(h^{-o(1)}\delta^2\). Summing first up to a sufficiently small
+\(R_0=h^{o(1)}\) therefore leaves at least half of \eqref{collision}
+above \(R_0\). There the slope probability is at most
+\(\delta h^{-o(1)}\), and the event requires
+\(\operatorname{dist}(U,\mathbb R V)\le C\delta\) because
+\(|\operatorname{Im}\lambda|\le\delta\). Hence this last condition with
+\(|V|>R_0\) holds for a set of quadruples of mass at least \(h^{o(1)}\).
+Fix \(\tilde u,v,\tilde v\) by averaging. The resulting strip for \(u\)
+has width \(O(\delta)\), as required.
+\end{proof}
+
+\subsection{Keeping the direction across scales}
+
+Use nested dyadic cubes of sides in \([h^r,2h^r)\), still rescaling by
+\(h^r\). The block proof is unchanged since normalized coordinates remain
+bounded. For each prescribed \(r\) we can restrict \(X\) to one such strip
+per cube, retaining \eqref{bilinear}. Indeed prepare \(X\), and let \(b_P\)
+be the maximal conditional strip mass in each occupied cube. The mean of
+\(b_P\) is at least \(h^{o(1)}\). Otherwise on a subsequence it is
+\(\le h^e\) for some fixed \(e>0\). Delete whole cubes with
+\(b_P\ge h^{e/2}\), of total mass at most \(h^{e/2}\).
+The integral persists and the other conditional laws are unchanged, in
+contradiction to Lemma~\ref{strip}. Thus choosing a maximizing strip in
+each cube of the prepared set works. The same argument applies to \(Y\)
+by transposition. Each selection is made on the sets left by the previous
+ones.
+
+Put \(\theta=d/16\), and use a fixed finite list of exponents from
+\(2d\) to \(r_*=1/2-\theta\) with successive differences at most \(d/4\).
+Use every scale on both sides. Under the final probabilities, discard
+points in any cube of side comparable to \(R=h^r\) of mass below
+\(R h^{d/100}\) at its selected scale. By \eqref{onegrowth} the total
+discarded mass is at most \(h^{d/100-o(1)}\). This costs a negligible
+amount in \eqref{bilinear}. Each cube containing a survivor had, before
+this last deletion, two points at distance at least \(R h^{d/50}\) by
+the ball bound. They lie in all the selected ancestral strips.
+
+The first strip direction thus differs from horizontal, modulo \(\pi\),
+by at most \(O((h^{1/50-2d}+h^{d/2})h^{-d/50})\) by \eqref{straight}.
+Compare two consecutive directions with the difference of the two
+witnesses in the smaller cube. The larger side is at most
+\(2h^{-d/4}\) times the smaller, so the angle difference is
+\(O(h^{d/2-d/4-d/50})\). Both bounds are \(O(h^{d/5})\), and the list
+length is fixed. Consequently in each final cube of nominal side
+\(R=h^{1/2-\theta}\), on either side,
+\begin{equation}\label{horizontal}
+              |\operatorname{Im}(z-z')|\le C R h^{d/5}
+\end{equation}
+for all surviving points. The witnesses need not themselves survive.
+
+\subsection{Tangential cancellation}
+
+Take one final cube pair, with base points \(x_0,y_0\) in the surviving
+sets. Write \(u=\operatorname{Re}(x-x_0)/R\),
+\(v=\operatorname{Re}(y-y_0)/R\), and \(\tau=h/R^2=h^{2\theta}\).
+Remove the separated phases in this pair. By \eqref{eq:5.4} and
+\eqref{horizontal} the remaining phase divided by \(h\) is
+\[
+ c_0 uv/\tau+O\!\left(h^{-o(1)}(R+h^{d/5})/\tau\right),\qquad
+ c_0=c\operatorname{Re}((x_0-y_0)^{-2}).
+\]
+The error is a positive power of \(h\), and
+\(h^{o(1)}\le |c_0|\le h^{-o(1)}\) by \eqref{straight} and separation.
+Freezing the amplitude costs \(O(Rh^{-o(1)})\).
+
+Discard final cubes of probability below \(R h^{o(1)}\), choosing the
+exponent tending to zero slowly enough that the discarded contribution
+is negligible as in Section~\ref{sec:5.1}. Under the remaining conditional
+laws the horizontal coordinates have mass at most \(h^{-o(1)}\tau\)
+on intervals of length \(\tau\). Indeed the corresponding points lie in
+balls of radius \(O(R\tau)\) by \eqref{horizontal}, so use
+\eqref{onegrowth} and the retention threshold. After removing the separated phases, take
+conditional expectations of the two bounded weights given their respective
+horizontal coordinates. These expectations still have modulus at most one
+and leave the linearized integral unchanged. Apply the fourth-moment
+calculation \eqref{eq:5.6}--\eqref{eq:5.8} in one real dimension with
+resolution \(\tau\), scalar \(c_0\) and both exponents equal to one.
+It rules out a conditional block of norm at least \(h^{o(1)}\): its large
+Fourier values take only \(h^{-o(1)}\) intervals of length \(\tau\), of
+total translated probability at most \(h^{-o(1)}\tau\).
+But some such block must exist by averaging \eqref{bilinear} over the
+parent probabilities, since the frozen amplitudes are bounded by
+\(h^{-o(1)}\) and the errors are negligible. This contradiction completes
+the entropy proof of Theorem~\ref{gap}.
+
+\section{Entropy and the projection to the base}\label{sec:9}
+
+\begin{lemma}\label{normal}
+On the quotients considered here \(h_\nu\le n\) for every flow-invariant probability, and, in finite volume, \(h_m=n\).
+\end{lemma}
+
+\begin{proof}
+
+On the universal cover a forward Bowen ball, defined by distance less than \(r\) at each of the times
+\(0,\ldots,N-1\), has Liouville volume between \(c_r e^{-nN}\) and \(C_r e^{-nN}\) for fixed
+sufficiently small \(r\). Indeed use group coordinates with local unstable, flow and stable parameters
+on the unit tangent bundle. Conjugation by the diagonal group scales the unstable parameters by \(e^t\),
+the stable parameters by \(e^{-t}\) and leaves the flow parameter fixed. A box with these respective
+radii \(c r e^{-N},cr,cr\) stays close at all sample times. Conversely the bounds with a larger constant
+follow from the initial and last samples in these coordinates. To stay in the coordinate chart when
+reading the last sample, use the fixed expansion bound in one step and induction through the samples,
+choosing \(r\) small. The volume density in the initial chart is bounded above and below uniformly by
+homogeneity. In particular, any fixed compact subset of the quotient is covered by \(C_{r,K}e^{nN}\)
+Bowen balls, by using compact lifted pieces and packing disjoint half-radius balls upstairs.
+
+For the upper bound take a finite partition \(P\) with \(\nu\)-null boundaries, and a compact set of
+measure \(1-\varepsilon\) or larger. Record whether the initial point is there. Outside, pay at most
+\(N\log |P|\) for the name, weighted by probability at most \(\varepsilon\). Inside, record the index of
+a covering Bowen ball, then the positions where the name differs from that of its center and the
+corrected letters. Such discrepancies require the orbit to be in the \(2r\)-neighborhood of the
+boundaries. If its measure is \(\theta<1/2\), the expected cost for the positions is at most \(N
+H_2(\theta)\) by subadditivity and concavity of binary entropy (use an all-zero error vector outside the
+compact set). The expected correction cost is at most \(N\theta\log |P|\). Thus, with \(H_2\) the binary
+entropy,
+\[
+ H_\nu(P^N)\le \log 2+\log C_{r,K}+nN+
+ N\big((\varepsilon+\theta)\log |P|+H_2(\theta)\big).
+\]
+Divide by \(N\), let \(N\to\infty\), then \(r,\varepsilon\to0\). Null-boundary finite partitions suffice
+by regularity and approximation in partition entropy. This proves the upper bound.
+
+In finite volume, for Liouville probability, take the core and partition of Section~\ref{sec:2}, now with \(r\) as in that
+construction. Given a fixed compact set of initial vectors of probability \(1-\varepsilon\) or larger, a
+cylinder \(w\) restricted to it lies in the projection of at most \(C_{r,K}J^{\# E(w)}\) upstairs Bowen
+balls of radius \(O(r)\), by the same lifting and splitting argument. Hence its restricted probability
+is at most \(C'_{r,K}J^{\# E(w)}e^{-nN}\). Condition on starting in the compact set, use this bound in
+the Shannon entropy, and multiply by the probability of that event. Conditioning reduces entropy on
+average. Invariance bounds the expected number of exterior indices by \(N\mu_{\rm L}(E)\), where
+\(\mu_{\rm L}\) is Liouville probability. After division by \(N\) and passage to the limit the lower
+bound is \((1-\varepsilon)n-\mu_{\rm L}(E)\log J\). Exhaust the manifold and let
+\(\varepsilon\downarrow0\). This calculation includes finite-area plane quotients.
+\end{proof}
+
+\subsection{The dimension seen in the base}
+
+For a probability \(\vartheta\) ergodic for \(g^1\), write
+\[
+ H=h_\vartheta(g^1),\qquad
+ \bar\beta=\int_0^1(\pi g^t)_*\vartheta\,dt .
+\]
+The time average is important since \(\vartheta\) need not be invariant
+for the flow.
+
+\begin{lemma}\label{base}
+Every Borel set of positive \(\bar\beta\)-mass has Hausdorff dimension
+at least \(1+H\). On a surface this improves to \(1+\min(2H,1)\),
+and \(\bar\beta\) is absolutely continuous when \(H>1/2\).
+\end{lemma}
+\begin{proof}
+We give the name estimates used in both assertions. Choose a finite
+partition \(Q\) with \(\vartheta\)-null boundaries and entropy rate
+\(H_Q\) arbitrarily close to \(H\). The upper bound of Lemma~\ref{normal}
+uses only time-one invariance. Refine \(Q\) by the core partition of
+Lemma~\ref{code}, taking \(\vartheta(E)\) arbitrarily small and again
+avoiding boundary mass. Continue to write \(Q,H_Q\) for the refinement
+and its rate. Its symbols specify the core cell or the exterior symbol.
+
+Write \(Q_{i}^{j}\) for the names at times \(i,\ldots,j\), identifying
+a name with its cylinder. For any small \(\xi>0\), on sets increasing
+to full measure the following hold for every sufficiently large \(N\),
+with a common starting index on each set:
+\begin{align*}
+ \vartheta(Q_{-N}^{N-1}(x))&\le \exp[-2N(H_Q-\xi)],\\
+ \vartheta(Q_{-N}^{-1}(x))&\ge \exp[-N(H_Q+\xi)].
+\end{align*}
+These are the two-sided and backward Shannon--McMillan--Breiman
+estimates. To recall the two-sided version, let \(I_j\) be the information
+of the present symbol given the preceding \(j\) symbols. The \(I_j\)
+converge almost surely by martingale convergence and have integrable
+supremum. Indeed for each symbol stop the first time its conditional
+probability falls below \(e^{-a}\). The probability of stopping and seeing
+that symbol is at most \(e^{-a}\), by conditioning on the stopping cells.
+The chain rule sums \(I_{i+N}\circ g^i\) over \(-N\le i<N\).
+Replace \(I_{i+N}\) by its limit. The first fixed number \(k\) of errors
+is \(o(N)\) almost surely by integrability and Borel--Cantelli. The mean
+of the remaining absolute errors is bounded in the limit by
+\(\int\sup_{j\ge k}|I_j-I_\infty|\,d\vartheta\) by the ergodic theorem.
+Let \(k\to\infty\) and use \(\int I_\infty\,d\vartheta=H_Q\).
+
+Require also at most \(N(\vartheta(E)+\xi)\) exterior symbols in the past,
+and at most a fraction \(\xi\) of visits to a sufficiently small
+\(2\rho\)-neighborhood of the boundaries in each half of the name.
+This is possible by the ergodic theorem. In a Bowen ball of radius
+\(\rho\) on either half, the names of these good points have at most
+\(\exp(N c_Q(\xi))\) possibilities, where \(c_Q(\xi)\to0\) for fixed \(Q\).
+Indeed compare with one good point in the ball and count words differing
+in at most \(\xi N\) positions by the binomial bound.
+
+Work on a compact piece of one initial lift and restrict to one such
+good set. Countably many pieces and starting indices suffice. We first
+estimate the time-averaged base mass in a ball of radius \(e^{-N}\)
+upstairs. Fix a past name. Starting with a fixed finite cover of the
+compact piece, the backward lifting argument of Lemma~\ref{code} leaves
+at most
+\[
+             C J^{N(\vartheta(E)+\xi)}
+\]
+pieces of bounded diameter at time \(-N\). Consider in one piece the
+trajectories which hit the ball at some \(t\in[0,1]\). The unit vectors
+at their respective hits have diameter \(O(e^{-N})\). In fact they
+point away from positions at time \(-N\) at distance at least \(N\)
+from the hits. At a common hit position the angular bound follows from
+the hyperbolic cosine law and bounded separation of those past positions.
+Moving the hit position by \(2e^{-N}\) costs \(O(e^{-N})\) as the distance
+function from a past position has Hessian bounded by \(\coth(N-1)\)
+there.
+
+Subdivide the hit vectors at scale \(c\rho e^{-N}\) and the hit times
+at scale \(c\rho\). This takes \(O_\rho(1)\) cells and puts each cell
+in a forward Bowen ball of radius \(\rho\), since
+\(\|dg^t\|\le C e^{|t|}\) upstairs and a time shift costs its length.
+For each admissible future name the ratio of the two cylinder estimates
+bounds its conditional probability given the past by
+\(\exp[-N(H_Q-3\xi)]\). Sum over future names and pieces, then average
+over past names. Each lifted geodesic spends at most \(2e^{-N}\) time
+in the ball. Thus the restricted time average gives it mass at most
+\[
+ C_\rho \exp\!\left[-N\big(1+H_Q-3\xi-c_Q(\xi)
+                        -(\vartheta(E)+\xi)\log J\big)\right].
+\]
+This ball bound gives the same lower bound on dimension, by summing over
+Hausdorff covers. Local isometries preserve the conclusion by countable
+subdivision. Let \(\xi\downarrow0\) for each partition, then let the
+entropy approximation error and the exterior mass go to zero.
+
+\smallskip
+\noindent\emph{Surface improvement.}
+Use the Klein disk upstairs. On small compact pieces, after a rotation,
+the geodesics for \(0\le t\le1\) run along straight lines
+\((x,a+bx)\) with bounded slope and speed in \(x\) bounded away from
+zero. The line parameter \(p=(a,b)\) and a flow time along it are smooth
+coordinates with fixed orientation on the piece. Let \(\lambda\) be
+the distribution of \(p\) for the restricted good set. A parameter ball
+of radius \(e^{-N}\) requires only \(O_\rho(1)\) two-sided Bowen balls:
+subdivide the parameters at scale \(c\rho e^{-N}\) and the bounded flow
+time at scale \(c\rho\), as above. The first cylinder estimate now gives
+\[
+ \lambda(B(p,e^{-N}))\le
+ C_\rho\exp[-2N(H_Q-\xi-c_Q(\xi))].
+\]
+For any fixed \(0<\alpha\le1\) with \(\alpha<2H\), choose the partition
+and \(\xi\) so that this exponent of decay exceeds \(\alpha\).
+Then \(\iint |p-p'|^{-\alpha}\,d\lambda(p)d\lambda(p')<\infty\)
+by summing on annuli.
+
+The restricted time average is dominated by a constant times the image
+\(\sigma\) of \(dx\,d\lambda(p)\) under \((x,p)\mapsto(x,a+bx)\)
+for \(x\) in a fixed bounded interval. For two images at distance at
+most \(r\) one needs \(|x-x'|\le r\) and
+\(|a-a'+(b-b')x|\le Cr\). The latter cuts out length at most
+\(C'\min(1,r/|p-p'|)\), by distinguishing whether the slope difference
+is a fixed small fraction of \(|p-p'|\) or larger. Consequently
+\[
+       \int \sigma(B(z,r))\,d\sigma(z)\le C_\alpha r^{1+\alpha}.
+\]
+This gives finite energy of every order below \(1+\alpha\), hence the
+dimension bound by restricting to sets of bounded potential. For
+\(\alpha=1\) the bound gives uniformly bounded \(L^2\) norms after
+convolution with normalized disk indicators, by expanding the square.
+A weak \(L^2\) limit is a density. Passing through the countable
+restrictions proves the assertions, with \(H=0\) already covered by
+the first bound.
+\end{proof}
+
+\begin{proof}[Proof of the mass bounds]
+Decompose \(\nu\) into ergodic probabilities \(\vartheta\) for \(g^1\).
+By flow invariance the average of their \(\bar\beta\)'s is \(\beta\).
+For a volume-null \(D_j\) charged by \(\bar\beta\), Lemma~\ref{base}
+gives \(H/n\le (s_j-1)_+/2\). In the surface case with \(s_j=2\)
+this uses absolute continuity above \(H=1/2\). As the sets are disjoint
+and \(H\le n\),
+\[
+ \sum_j\left(1-\frac{(s_j-1)_+}{2}\right)\bar\beta(D_j)
+                   \le 1-H/n .
+\]
+Integrate and use the ergodic decomposition formula for entropy and the
+entropy bound of Theorem~\ref{gap}. This gives \eqref{smallmass}.
+On a surface take a null carrier of the singular part.
+
+Every periodic orbit comes from an axis of an element of the countable
+group \(\Gamma\). Thus \(\pi(\mathcal P)\) is a countable union of
+curves, and \eqref{smallmass} bounds even its base mass by \(1/2-\epsilon\).
+In dimension three apply the same inequality to \(\pi(\mathcal P)\)
+and \(D\setminus\pi(\mathcal P)\). Points over the first set carry
+weight one, including nonperiodic vectors there. This proves the stated
+joint estimate. For an arbitrary such mixture in dimension three
+use entropy directly. Each pushforward is a factor
+of a flow of entropy one by Lemma~\ref{normal}, so the mixture has entropy
+at most one by the integral formula.
+\end{proof}
+
+\subsection{Flat bundles and escape}
+
+\begin{proof}[Proof of Corollary~\ref{flat}]
+Run the contradiction in Section~\ref{sec:4} over all bundle-valued
+sequences from the outset, including the trivial line bundle. We check
+that this yields a single pair of constants for the entire class.
+Use parallel trivializations over lifted balls. In these coordinates a
+scalar observable acts by local scalar quantization tensored with the
+identity. Transitions on each connected overlap are constant unitary
+operators. Thus comparison of local quantizations, localization off the
+shell and the commutator calculation have the same norm errors in
+every fiber. For the initial compact cutoffs and charts we take the overlaps
+in common lifts, splitting them into finitely many pieces if necessary.
+
+In Section~\ref{sec:3} lift a section to an equivariant Hilbert-valued
+function. Its squared norm is periodic, so the unfolding bound for every
+finite-range error is unchanged. Products descend by equivariance and
+the truncated cosine propagator descends by wave uniqueness for the
+connection Laplacian. Indeed on a lifted ball the equation is componentwise
+scalar, and the spectral theorem applies to the nonnegative self-adjoint
+Laplacian defined by the energy form. Local operator bounds tensor with the
+identity isometrically. In particular the squared partition calculation for
+\(V_\sigma\) is uniform. To obtain the upper norm bound apply the product
+rule to a square root of \(1+\varepsilon-\chi^2\psi^2\), constant off a
+compact phase set, and then let \(\varepsilon\downarrow0\).
+
+Use squared fiber norms in the path laws and vector norms in the Hall
+inequalities. In Lemma~\ref{change} each common-lift term is the
+scalar kernel tensored with one constant change of frame. Endpoint
+indicators are scalar. Taking the triangle inequality over the finitely
+many terms before choosing a term of large norm therefore reduces exactly
+to \eqref{eq:3.3}. Neither the number of terms nor their norm bounds involve
+the fiber dimension. All subsequent estimates are scalar. For a covering,
+the unitary identification with sections having fiber \(\ell^2\) of the
+sheets intertwines the energy forms, hence also the Laplacians. This
+includes infinite-sheeted covers.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{compactescape}]
+We recall the upper bound \(h_\nu\le\delta_\Gamma\) for invariant
+probabilities (compare the variational principle of \cite{OP}).
+In the proof of Lemma~\ref{normal} require the base points at both
+times \(0,N\) to belong to a fixed compact set of marginal probability
+at least \(1-\varepsilon\). This loses at most \(2\varepsilon\) in
+probability. Choose finitely many lifted balls of radius \(r\) projecting
+onto a cover of the compact set. A lifted segment starts in one such ball
+and ends in a translate of another by \(\gamma\) with
+\(d(o,\gamma o)\le N+O_r(1)\). For each choice of balls and translate,
+convexity of distance bounds the base separation of two such segments
+by \(2r\) throughout. Looking one unit ahead gives \(O(r)\) separation
+of unit vectors at all sample times, by smooth dependence on the two
+positions at distance one and homogeneity. Hence for each \(a>0\) we
+need at most \(C_{r,a}e^{(\delta_\Gamma+a)N}\) Bowen balls. The same name
+correction argument proves the bound on letting \(a\downarrow0\).
+
+Take \(C=2/\eta\). If the estimate failed for arbitrarily small \(h\)
+at fixed \(M,K\), normalize the offending states. The scaled residual
+is at most \(\eta/2\) and the exterior mass at most \(\eta^2/4\).
+Extract a vague limit by local positivity and a countable exhaustion.
+A compact cutoff between zero and one equal to one on \(K\), together
+with spectral localization, gives \(m_0\ge1-\eta^2/4\). Theorem~\ref{gap}
+and Corollary~\ref{flat} contradict the entropy upper bound.
+\end{proof}
+
+\subsection{Separation of the escaping mass}
+
+The size of the lost mass does not matter if one can cut it off with
+negligible cost on the logarithmic scale.
+
+\begin{corollary}\label{movingcore}
+Let \(m_0>0\) and \(d_*=\limsup (L/h)\|(h^2P^2-1)u_h\|_2\le\eta\sqrt{m_0}\).
+Suppose that for some \(z_0\in M\) and \(c>0\),
+\begin{equation}\label{movingball}
+ \liminf_{h\to0}\int_{B(z_0,cL)} |u_h|^2\,d\operatorname{vol}=m_0 .
+\end{equation}
+Then the conclusions of Theorem~\ref{gap} and Corollary~\ref{planes}
+hold for \(\nu\), also in the bundle setting of Corollary~\ref{flat}.
+
+More generally, let \(\omega\) be any subsequential weak limit on
+\([0,\infty]\) of the laws of \(d(z_0,z)/L\) under
+\(|u_h(z)|^2\,d\operatorname{vol}(z)\). In place of \eqref{movingball}
+it suffices that one such limit satisfy, with \(a_j=2^{-j}\),
+\begin{equation}\label{shellseries}
+ \omega(\{0\})=m_0,\qquad
+ \sum_{j\ge1}\frac{a_j^2}{a_j^2+\omega([a_j/2,a_j])}=\infty .
+\end{equation}
+\end{corollary}
+\begin{proof}
+Every such limit has \(\omega(\{0\})\ge m_0\) by exhaustion with fixed
+compact cutoffs and the closed interval bound on \([0,b]\) for \(b>0\).
+Along a subsequence realizing \eqref{movingball}, the open interval
+\([0,c)\) has limiting measure at most \(m_0\) by weak convergence
+after further extraction. This gives \eqref{shellseries}. The series
+also diverges if infinitely many of the annuli have mass \(O(a_j^2)\).
+
+Fix a limit as in \eqref{shellseries} and write \(b_j=\omega([a_j/2,a_j])\).
+For each fixed \(j\), take a smooth cutoff \(0\le\chi_j\le1\), one
+inside radius \(5a_j L/8\) and zero beyond \(7a_j L/8\), with gradient
+and Laplacian bounded by \(C/(a_j L)\). Indeed lift a Lipschitz cutoff
+with transition between \(2a_j L/3\) and \(5a_j L/6\) to the universal
+cover. Average with a smooth nonnegative radial probability kernel
+of range one. This descends by equivariance. For either derivative
+subtract the value of the input at the center inside the differentiated
+integral, using constant preservation and the \(O(1/(a_j L))\) Lipschitz
+bound. Here \(h\) is sufficiently small for the chosen \(j\).
+
+On the transition annulus the limsup of the squared norm of
+\(h\nabla u_h\) is at most \(b_j\). Indeed take a real cutoff
+\(0\le\zeta_j\le1\) equal to one on that annulus, supported between
+radii \(a_j L/2\) and \(a_j L\), with the same derivative bounds.
+Use the closed interval bound and the identity
+\[
+ \|h\nabla(\zeta_j u_h)\|_2^2
+ =\operatorname{Re}\langle h^2P^2u_h,\zeta_j^2u_h\rangle
+                         +h^2\|\,|d\zeta_j|u_h\|_2^2 .
+\]
+This holds also for the unitary connection. The product rule therefore
+gives
+\[
+ \limsup_{h\to0} (L/h)^2\|[h^2P^2,\chi_j]u_h\|_2^2\le C b_j/a_j^2 .
+\]
+All limits here are along the chosen subsequence.
+
+For \(J\le j\le K\) put \(w_j=a_j^2/(a_j^2+b_j)\),
+\(W=\sum w_j\), and \(\chi=W^{-1}\sum w_j\chi_j\).
+The commutators have disjoint supports. Thus the last limsup for
+\(\chi\) is bounded by \(C W^{-2}\sum w_j^2 b_j/a_j^2\le C/W\).
+For each fixed finite range, the liminf of \(\|\chi u_h\|_2^2\)
+is at least \(m_0\) by exhaustion, while its limsup is at most
+\(\omega([0,a_J])\). Let \(J\to\infty\), taking \(K\) so \(W\ge J\),
+and choose \(h\) sufficiently small at each step that these estimates
+hold within \(1/J\) and \(a_K L\to\infty\). Then \(\chi\) is eventually
+one on every compact set and \(\|\chi u_h\|_2^2\to m_0\).
+The normalized sections \(\chi u_h/\|\chi u_h\|_2\) have probability
+limit \(\nu\) and scaled residual of limsup at most \(d_*/\sqrt{m_0}\).
+Apply Theorem~\ref{gap} and Corollaries~\ref{planes} and~\ref{flat}.
+\end{proof}
+
+\subsection*{Limits of the argument}
+The proof uses saturation of the volume estimate. If \(a+b=n+\tau\) with
+\(\tau>0\), the upper bound on \(|X||Y|\) becomes \(h^{n-\tau-o(1)}\).
+After normalization to probability spaces, a lower bound \(h^{o(1)}\)
+for the original operator then guarantees only \(h^{\tau/2+o(1)}\).
+The fourth moment and its square in \eqref{eq:6.3} can lose powers
+\(h^{2\tau}\) and \(h^{4\tau}\). At resolution \(\delta=h^d\) the latter
+is \(\delta^{4\tau/d}\). Shortening the intervals increases this loss.
+The argument does not give full entropy or exclude small positive periodic mass.
+
+There is also a restriction at infinity. We took a diagonal on which both
+the normalized spectral error and the missing mass tend to zero. For a
+fixed loss of mass the error in removing the cutoff in \eqref{eq:4.5} need
+not vanish. Thus the proof gives a tolerance in \eqref{defect}, without
+treating arbitrary positive surviving mass in the absence of a separation
+condition such as \eqref{movingball}.
+
+\appendix
+\section{A dynamical test for exceptional directions}\label{sec:appendix}
+
+Here is a complementary use of the slopes in \eqref{eq:6.7}. In a
+finite-volume three-manifold, one can sometimes verify the determinant
+condition of the discretized projection theorem directly from a single
+endpoint law. The test detects departures from plane averages. It has
+no force on a plane itself, which is why Section~\ref{sec:8} uses both
+endpoints. This appendix is independent of the entropy proof.
+
+Assume \(M\) oriented and of finite volume.
 For this section \(n=2\). Write the oriented frame bundle as \(X_G=\Gamma\backslash
 G,\ G=\operatorname{PSL}_2(\mathbb C)\), and project a frame to the image of the standard upward unit
 vector at \((0,1)\) by \(\pi:X_G\to S\). Let \(n_b\) denote horizontal translation by \(b\in\mathbb C\)
@@ -1082,16 +1908,15 @@ It does not depend on \(e\), since right rotations about the vertical fix \(\pi\
 groups. The set is convex and vaguely compact. Indeed this follows from weak-star compactness in the
 dual of \(C_0(X_G)\) and properness of \(\pi\).
 
-\begin{proposition}\label{cluster}
-For any sequence of probability quantum limits on \(M\) with \(h_{\mu_i}\to1\), every vague cluster
-point belongs to \(\mathcal C\).
-\end{proposition}
-
-The proof first tests the measures in \(\mathcal C\) against averages over a short line of frames. An
-exponential estimate for exceptional points on such a line will then replace the elementary strip count
-in Section~\ref{sec:7}.
-
-\subsection{Limiting line averages}\label{sec:8.1}
+By Ratner's theorem \cite{Rat} applied to the group generated by the two
+opposite real unipotent subgroups of \(H_e\), the nonzero elements, after
+normalization, are mixtures of ambient volume and projected Liouville
+probabilities of immersed finite-area planes. Indeed a connected subgroup
+containing \(H_e\) is \(H_e\) or \(G\), as also follows from the Lie algebra
+argument below. The orbit \(\Gamma g H_e\) of finite invariant volume is
+the unit tangent bundle of the plane modulo \(g^{-1}\Gamma g\cap H_e\),
+and \(\pi\) induces the map from the plane immersion.
+\subsection{Limiting line averages}\label{sec:A.1}
 
 \begin{lemma}\label{avg}
 For \(F_0\in C_c^\infty(S,\mathbb R)\) put \(b_*=\sup_{\nu\in\mathcal C}\int F_0\,d\nu\). Then
@@ -1106,7 +1931,7 @@ invariant by \(a_s\) and by \(U_e\). The first assertion follows by shifting the
 second, right translation by \(n_{ce}\) shifts \(r\) by \(ce^{-t}\), with vanishing average boundary
 error.
 
-We give the classification detail needed to deduce \(H_e\)-invariance. Normalize a nonzero limit, and
+We give the classification details needed to deduce \(H_e\)-invariance. Normalize a nonzero limit, and
 decompose it into \(U_e\)-ergodic probabilities. Ratner's measure classification \cite{Rat} for a
 one-parameter unipotent subgroup says that these are homogeneous probabilities on closed orbits \(xJ\)
 of connected subgroups \(J\supset U_e\), with lattice stabilizer. The possibilities needed here are as
@@ -1151,7 +1976,7 @@ including Haar measure. The zero limit is allowed as well. Taking a sequence app
 using properness of \(\pi\) proves \eqref{eq:8.1}, even when some mass escapes in the line averages.
 \end{proof}
 
-\subsection{A power saving on exceptional lines}\label{sec:8.2}
+\subsection{A power saving on exceptional lines}\label{sec:A.2}
 
 \begin{lemma}[Exceptional line segments]\label{line}
 For each \(\eta>0\) there are \(\gamma>0,C_\eta<\infty\) such that the set
@@ -1192,176 +2017,106 @@ and absorb bounded times into the constant. A subpower thickening in units of \(
 covering with a subpower number of parallel strips of width \(O(e^{-T})\), using the uniformity in the
 starting frame.
 
-\subsection{Separation by a test function}\label{sec:8.3}
+\subsection{A determinant bound}
 
-\begin{proof}[Proof of Proposition~\ref{cluster}]
-Pass to a subsequence converging vaguely to \(\nu\). Suppose \(\nu\notin\mathcal C\). Separation from a
-compact convex subset of the dual of \(C_0(S)\), followed by uniform approximation, gives a real
-\(F_0\in C_c^\infty(S)\) with \(\int F_0\,d\nu>b_*\). Choose \(\eta>0\) so that this integral exceeds
-\(b_*+3\eta\). Use this test in Section~\ref{sec:4}. By \eqref{eq:4.2} the coupling with weight a
-positive constant multiple of \((p_0-b_*-3\eta)_+\), scaled to be at most one, has positive mass. By
-\eqref{eq:7.3} and the support of its two marginals we may select a critical pair with \(p=q=1\) and
-\(q_0>b_*+3\eta\).
+Fix separated bounded boxes as in Section~\ref{sec:6.1}, and let
+\(x,x'\) be two points in the first box with \(|x-x'|\ge h^{o(1)}\).
+For \(y\) in the second box form \(\lambda(y)\) by \eqref{eq:6.7} and
+put \(V_y=(\ker\pi_y)^\perp\), where \(\pi_y(u,v)=u-\lambda(y)v\).
+We allow the same subpower chart losses as before.
 
-Choose \(d\) in \eqref{eq:6.1} sufficiently small, after fixing the saving \(\gamma\) of
-Lemma~\ref{line} for margin \(\eta/2\). For \(u=2z/5,v=z/2,0<z\le d\), the test increment satisfies
+\begin{proposition}\label{detcriterion}
+Suppose a probability \(\omega_h\) on the second box satisfies
+\eqref{onegrowth} with its support in place of \(X\) and itself in
+place of \(m_X\). Fix \(0<d<1\), a test \(F_0\) as above and \(\eta>0\).
+Assume that for each fixed \(0<z\le d\), putting
+\(u=2z/5,\ v=z/2\), for all sufficiently small \(h\) and all
+\(y\in\operatorname{supp}\omega_h\),
 \[
-                     B_0(v)-B_0(u)>(b_*+2\eta)(v-u).
+ \frac1{(v-u)L}\int_{uL}^{vL}
+       F_0(\pi(g n_y a_{-t}))\,dt\ge b_*+\eta ,
 \]
-The endpoint paths converge uniformly to \(B_0\) on the chosen sets. For any sequence of \(z\)'s bounded
-away from zero, the actual segment averages therefore exceed \(b_*+\eta\) eventually. Work in the
-original \(b\) chart. The backward reference ray is the upward vector at \((b,e^{-t})\), exactly of the
-form \(\pi(x n_b a_{-t})\) with the chart frame \(x\). At time \(uL\) rescale a starting ball by
-\(h^{-u}\). Its strip has bounded length and width \(h^{-o(1)}\exp(-(v-u)L)\). More precisely, for
-center \(b_0\) and \(b=b_0+h^u b'\) the frame at \(uL\) is
+where the frame \(g=g(h)\in X_G\) is common to all support points and scales. Then for some fixed
+\(\kappa>0\), uniformly in real two-planes \(W\subset\mathbb C^2\),
 \[
- x n_b a_{-uL}=(x n_{b_0}a_{-uL})n_{b'}.
+ \omega_h\{y:|\det(\operatorname{proj}_{V_y}|_W)|\le\ell\}
+          \le h^{-o(1)}\ell^\kappa\qquad(h^d\le\ell\le1).
 \]
-The test bound is used on \(Y_*\). Only the determinant condition is imposed on \(c_Y(y)\). Cover the
-rescaled strip by parallel strips of width \(O(e^{-(v-u)L})\) and use the thickened-segment consequence
-of Lemma~\ref{line} with \(T=(v-u)L\). Each such strip now needs only
-\[
-                         h^{-(1-\gamma)(v-u)-o(1)}
-\]
-balls at physical scale \(h^v\) to cover the relevant endpoints. By \(q=1\) we can also choose \(d\)
-with \(B(v)-B(u)\ge(1-\gamma/2)(v-u)\). Thus the regular-gradient portion in Section~\ref{sec:7} has
-probability at most
-\[
-                  h^{B(v)-B(u)-(1-\gamma)(v-u)-o(1)}
-                           \le h^{-o(1)}\ell^{\gamma/20}.
-\]
-For \(z\to0\) the trivial bound suffices with a subpower loss, as explained after \eqref{eq:7.2}.
-Together with the critical-point portion this is \eqref{eq:6.6}. The contradiction to \eqref{eq:6.4}
-proves \(\nu\in\mathcal C\).
-\end{proof}
+\end{proposition}
 
-\subsection{Equality and projection of plane measures}\label{sec:8.4}
-\begin{proof}[Proof of Theorem~\ref{three}]
-Section~\ref{sec:5} gives \(h_\mu\ge1\). If \(h_\mu=1\), apply Proposition~\ref{cluster} to the constant
-sequence \(\mu_i=\mu\).
-By the definition of \(\mathcal C\) there is a right \(H_e\)-invariant lift, necessarily of mass one.
-Ergodic decomposition for \(H_e\) and Ratner's theorem \cite{Rat} for groups generated by unipotents
-give Haar measure and closed finite-volume \(H_e\)-orbit probabilities as the only components, by the
-same subgroup calculation. In fact a connected intermediate group contains \(H_e\), so the Lie algebra
-argument above gives just \(H_e\) and \(G\). A finite-volume orbit \(\Gamma gH_e\) identifies with
-\[
- (g^{-1}\Gamma g\cap H_e)\backslash H_e ,
-\]
-the oriented unit tangent bundle of the finite-area plane quotient by the indicated lattice. The map
-induced by \(g\) is a totally geodesic immersion on the base. Its projected measure is the pushforward
-of intrinsic Liouville probability. Ambient Haar measure projects to \(m\).
-
-A closed \(H_e\)-orbit projects with at most countably many preimages of a unit tangent vector. To see
-this, fix a lift of the vector. There are countably many lifted planes, with a unique adapted frame in
-each oriented plane containing that vector. This countable-to-one factor preserves entropy for the
-time-one maps. Indeed, conditional on a projected point the initial lift has a countable probability
-distribution. Given \(\varepsilon>0\), retain \(j\) atoms of total mass at least \(1-\varepsilon\) on
-that fiber. Each determines an entire orbit. For a partition of size \(k\) the conditional entropy of
-length-\(N\) names there is bounded by
-\[
- \log 2+\log j+\varepsilon N\log k.
-\]
-The number \(j\) may depend on the fiber. Dividing by \(N\) and then letting \(\varepsilon\) tend to
-zero gives zero pointwise. Dominated convergence, with majorant \(\log k\), gives zero relative entropy
-for each finite partition. The entropy addition formula for factors now gives the assertion. The
-projected plane measures thus have entropy \(1\), and ambient Liouville measure has entropy \(2\) by the
-volume calculation in Section~\ref{sec:9}. By the integral decomposition formula for metric entropy, if
-the ambient Haar weight is \(a\), then \(h_\mu=2a+(1-a)\). Thus \(a=0\). This proves the stated equality
-restriction.
-\end{proof}
-
-\section{Entropy normalization and periodic mass}\label{sec:9}
-
-\begin{lemma}\label{normal}
-On the quotients considered here \(h_\nu\le n\) for every flow-invariant probability, and \(h_m=n\).
-\end{lemma}
+The determinant is taken in orthonormal bases. This is the direction
+hypothesis in \cite[Theorem~1]{He} against \(W^\perp\), as seen by
+completing an orthonormal basis of \(W\). For the planar predecessor see
+\cite[Theorem~5]{B}.
 
 \begin{proof}
-
-On the universal cover a forward Bowen ball, defined by distance less than \(r\) at each of the times
-\(0,\ldots,N-1\), has Liouville volume between \(c_r e^{-nN}\) and \(C_r e^{-nN}\) for fixed
-sufficiently small \(r\). Indeed use group coordinates with local unstable, flow and stable parameters
-on the unit tangent bundle. Conjugation by the diagonal group scales the unstable parameters by \(e^t\),
-the stable parameters by \(e^{-t}\) and leaves the flow parameter fixed. A box with these respective
-radii \(c r e^{-N},cr,cr\) stays close at all sample times. Conversely the bounds with a larger constant
-follow from the initial and last samples in these coordinates. To stay in the coordinate chart when
-reading the last sample, use the fixed expansion bound in one step and induction through the samples,
-choosing \(r\) small. The volume density in the initial chart is bounded above and below uniformly by
-homogeneity. In particular, any fixed compact subset of the quotient is covered by \(C_{r,K}e^{nN}\)
-Bowen balls, by using compact lifted pieces and packing disjoint half-radius balls upstairs.
-
-For the upper bound take a finite partition \(P\) with \(\nu\)-null boundaries, and a compact set of
-measure \(1-\varepsilon\) or larger. Record whether the initial point is there. Outside, pay at most
-\(N\log |P|\) for the name, weighted by probability at most \(\varepsilon\). Inside, record the index of
-a covering Bowen ball, then the positions where the name differs from that of its center and the
-corrected letters. Such discrepancies require the orbit to be in the \(2r\)-neighborhood of the
-boundaries. If its measure is \(\theta<1/2\), the expected cost for the positions is at most \(N
-H_2(\theta)\) by subadditivity and concavity of binary entropy (use an all-zero error vector outside the
-compact set). The expected correction cost is at most \(N\theta\log |P|\). Thus, with \(H_2\) the binary
-entropy,
+For an orthonormal basis \((u_1,v_1),(u_2,v_2)\) of a real test plane \(W\subset\mathbb C^2\),
+\begin{equation}\label{eq:7.1}
+\begin{aligned}\det(\pi_y|_W)
+    &=\operatorname{Im}\big(\overline{u_1-\lambda v_1}(u_2-\lambda v_2)\big)
+    \\ &= a_0+a_1\operatorname{Re}\lambda+a_2\operatorname{Im}\lambda+a_3|\lambda|^2.
+  \end{aligned}
+\end{equation}
+There is a uniform lower bound on the coefficient norm. Indeed let \(U\) be the real \(4\times2\) matrix
+with the indicated columns. With \([u,v]=\operatorname{Im}(\bar u v)\), the coefficients are
 \[
- H_\nu(P^N)\le \log 2+\log C_{r,K}+nN+
- N\big((\varepsilon+\theta)\log |P|+H_2(\theta)\big).
+ \begin{aligned}
+ &a_0=[u_1,u_2],\quad a_3=[v_1,v_2],\\
+ &a_1=-[v_1,u_2]-[u_1,v_2],\qquad
+ a_2=v_1\cdot u_2-u_1\cdot v_2.
+ \end{aligned}
 \]
-Divide by \(N\), let \(N\to\infty\), then \(r,\varepsilon\to0\). Null-boundary finite partitions suffice
-by regularity and approximation in partition entropy. This proves the upper bound.
-
-For Liouville probability, take the core and partition of Section~\ref{sec:2}, now with \(r\) as in that
-construction. Given a fixed compact set of initial vectors of probability \(1-\varepsilon\) or larger, a
-cylinder \(w\) restricted to it lies in the projection of at most \(C_{r,K}J^{\# E(w)}\) upstairs Bowen
-balls of radius \(O(r)\), by the same lifting and splitting argument. Hence its restricted probability
-is at most \(C'_{r,K}J^{\# E(w)}e^{-nN}\). Condition on starting in the compact set, use this bound in
-the Shannon entropy, and multiply by the probability of that event. Conditioning reduces entropy on
-average. Invariance bounds the expected number of exterior indices by \(N\mu_{\rm L}(E)\), where
-\(\mu_{\rm L}\) is Liouville probability. After division by \(N\) and passage to the limit the lower
-bound is \((1-\varepsilon)n-\mu_{\rm L}(E)\log J\). Exhaust the manifold and let
-\(\varepsilon\downarrow0\). This proof applies also to the finite-area plane quotients in
-Section~\ref{sec:8}.
-\end{proof}
-
-\begin{proof}[Proof of the periodic-mass bounds]
-Each periodic orbit lifts to the axis of an element of the countable group \(\Gamma\), so there are at
-most countably many such orbits. Normalized arclength on each has entropy zero. By affinity and
-Lemma~\ref{normal},
+Expanding the Gram determinant gives
 \[
-             h_\mu\le n(1-\mu(\mathcal P)).
+  1=\det(U^T U)=(a_0-a_3)^2+a_1^2+a_2^2
+       \le 2\sum_{j=0}^3 a_j^2.
 \]
-For \(n=1\) this completes Theorem~\ref{surf}. For \(n=2\) a mass of \(1/2\) would give equality at
-entropy one. Every projected plane probability gives zero mass to \(\mathcal P\), since the preimage of
-any one periodic trajectory is a countable union of flow lines, by the countable fibers above. The same
-vanishing holds for \(m\), hence for every element of \(\mathcal C\) by normalization and homogeneous
-decomposition. This proves the strict inequality in Corollary~\ref{period}.
+Since \(\pi_y\pi_y^T=(1+|\lambda|^2)I_2\), the absolute determinant for orthogonal projection is the
+modulus of \eqref{eq:7.1} divided by \(1+|\lambda|^2\).
 
-If the assertion for a fixed finite union \(D\) failed, there would be a sequence with
-\(\mu_i(D)\to1/2\), hence \(h_{\mu_i}\to1\). Take a vague cluster point \(\nu\). Since \(D\) is compact,
-\(\nu(D)\ge\limsup_i\mu_i(D)=1/2\) along the convergent subsequence. This contradicts
-Proposition~\ref{cluster}.
+Write \(\ell=h^z\). It suffices to work at every fixed \(z\in(0,d]\)
+with the same exponent \(\kappa\). Indeed round \(z\) down on a fixed
+finite mesh including zero, use monotonicity, then let the mesh tend to
+zero in the exponent. Denote the polynomial in \eqref{eq:7.1} by \(P\).
+The sublevel requires \(|P|\le h^{-o(1)}\ell\).
+Where \(|\nabla P|\le\ell^{1/4}\) in the \(\lambda\)-plane, Taylor
+expansion back to zero gives
+\[
+  1\lesssim(1+|\lambda|)^2(|P|+|\nabla P|+|a_3|).
+\]
+Thus \(|a_3|\ge h^{o(1)}\) there, and these values lie within
+\(h^{-o(1)}\ell^{1/4}\) of the critical point. The inverse ball estimate
+following \eqref{eq:6.7} bounds their probability by
+\(h^{-o(1)}\ell^{1/4}\).
+
+Cover the rest by at most \(h^{-u-o(1)}\) balls of radius \(h^u\)
+using \eqref{onegrowth}. At a remaining point in each ball the gradient
+of \(P\circ\lambda\) is at least \(h^{o(1)}\ell^{1/4}\) by
+\eqref{eq:6.7}, and its second derivatives are bounded by \(h^{-o(1)}\).
+Taylor expansion puts the sublevel in the ball in a strip of width
+\[
+ h^{-o(1)}(\ell+\ell^{4/5})/\ell^{1/4}\le h^{v-o(1)} .
+\]
+For center \(y_0\) and \(y=y_0+h^u b\), the frame at time \(uL\) is
+\((g n_{y_0} a_{-uL})n_b\). After rescaling, the strip has bounded length
+and width \(h^{-o(1)} e^{-T}\) for \(T=(v-u)L\). The thickened version of
+Lemma~\ref{line} therefore covers the relevant points in each ball by
+\(h^{-(1-\gamma)(v-u)-o(1)}\) balls of physical radius \(h^v\).
+Multiplying by the initial count and the ball mass bound gives
+\(h^{\gamma(v-u)-o(1)}=\ell^{\gamma/10}h^{-o(1)}\).
+Take \(\kappa=\min(1/4,\gamma/10)\).
 \end{proof}
-
-\subsection*{Limits of the argument}
-The proof uses saturation of the volume estimate. If \(a+b=n+\tau\) with \(\tau>0\), the upper bound on
-\(|X||Y|\) becomes \(h^{n-\tau-o(1)}\). After normalization to probability spaces, a lower bound
-\(h^{o(1)}\) for the original operator then guarantees only \(h^{\tau/2+o(1)}\). The fourth moment and
-its square in \eqref{eq:6.3} can lose powers \(h^{2\tau}\) and \(h^{4\tau}\). At resolution
-\(\delta=h^d\) the latter is \(\delta^{4\tau/d}\). Passing to shorter intervals increases this loss in
-the projection estimate. Thus the proof does not iterate to full entropy. Small positive periodic mass
-remains compatible with our bounds, as the example \(\mu_c\) illustrates. The general Rudnick--Sarnak
-conjecture remains open.
-
-There is a separate restriction at infinity. The argument for \eqref{eq:4.5} uses that the norm removed
-by truncation tends to zero. Renormalizing a vague limit of mass less than one cannot give this norm
-estimate. Vague limits in Proposition~\ref{cluster} occur only after forming probability quantum limits.
 
 \section*{Finite verification}
-The companion program checks finite examples of the counting, matching and complementary
-increment inequalities by exact arithmetic. It also tests the boundary and determinant identities,
-strip exponents, a Fourier fourth moment, the covariance inequality and the flat example.
+The companion program checks finite examples of the counting, matching,
+complementary increment and scalar elimination arguments by exact arithmetic. It also tests the boundary and determinant identities,
+strip and tangential exponents, a Fourier fourth moment, the covariance inequality and the flat example.
 The analytic estimates, limiting arguments and theorems are outside its scope.
 
 \section*{Author contributions and use of AI}
 Qian Peng and Peiwei Wu conceived the research program, shaped the mathematical framework and proof strategy, reviewed and revised the manuscript, and take responsibility for the content of the paper. AI assistants (Antigravity and Codex) contributed to proof exploration, verification scripting, and manuscript drafting.
 
-\begin{thebibliography}{Zha}
+\begin{thebibliography}{PW2}
 \small
 \raggedright
 \setlength{\itemsep}{2pt}
@@ -1388,6 +2143,10 @@ Yale University colloquium announcement, December 7, 2026, joint work with S.~Dy
 A.~Cohen and S.~Dyatlov, \emph{Nonlinear uncertainty principle},
 \arxiv{2610.37549} (2026).
 
+\bibitem[CLT]{CLT}
+A.~Cohen, Z.~Li and Z.~Tao, \emph{Escape of mass for finite-area hyperbolic surfaces},
+\arxiv{2610.37573} (2026).
+
 \bibitem[D]{D}
 S.~Dyatlov, \paper{10.4171/ICM2022/22}{Macroscopic limits of chaotic eigenfunctions},
 Proc. Int. Cong. Math. 2022, vol.~5, EMS Press, 2023, 3704--3723.
@@ -1402,6 +2161,15 @@ S.~Dyatlov and J.~Zahl,
 \paper{10.1007/s00039-016-0378-3}{Spectral gaps, additive energy, and a fractal uncertainty principle},
 Geom. Funct. Anal. \textbf{26} (2016), no.~4, 1011--1094.
 
+\bibitem[E]{E}
+S.~Eswarathasan, \paper{10.1007/s00220-025-05467-3}{Entropy of logarithmic modes},
+Comm. Math. Phys. \textbf{406} (2025), no.~12, Paper No.~294.
+
+\bibitem[ES]{ES}
+S.~Eswarathasan and L.~Silberman,
+\paper{10.1088/1361-6544/aa92e3}{Scarring of quasimodes on hyperbolic manifolds},
+Nonlinearity \textbf{31} (2018), no.~1, 1--29.
+
 \bibitem[He]{He}
 W.~He, \paper{10.4171/JFG/92}{Orthogonal projections of discretized sets},
 J. Fractal Geom. \textbf{7} (2020), no.~3, 271--317.
@@ -1409,6 +2177,29 @@ J. Fractal Geom. \textbf{7} (2020), no.~3, 271--317.
 \bibitem[KM]{KM}
 E.~Kim and N.~Miller, \emph{Semiclassical measures on hyperbolic manifolds},
 \arxiv{2503.01528} (2025).
+
+\bibitem[LL]{LL}
+F.~Ledrappier and E.~Lindenstrauss,
+\paper{10.1155/S1073792803208114}{On the projections of measures invariant under the geodesic flow},
+Int. Math. Res. Not. (2003), no.~9, 511--526.
+
+\bibitem[MM]{MM}
+M.~Ma and Q.~Ma,
+\paper{10.1007/s00220-024-05125-0}{Semiclassical analysis, geometric representation and quantum ergodicity},
+Comm. Math. Phys. \textbf{405} (2024), no.~11, Paper No.~259.
+
+\bibitem[Ma]{Ma}
+Q.~Ma, \paper{10.3934/jmd.2026019}{Arithmetic uniform ergodicity for flat vector bundles},
+J. Mod. Dyn. \textbf{22} (2026), 751--786.
+
+\bibitem[OSW]{OSW}
+W.~O'Regan, P.~Shmerkin and H.~Wang, \emph{Simple proofs of discretised projection theorems},
+\arxiv{2511.21656} (2025).
+
+\bibitem[OP]{OP}
+J.-P.~Otal and M.~Peign\'e,
+\paper{10.1215/S0012-7094-04-12512-6}{Principe variationnel et groupes kleiniens},
+Duke Math. J. \textbf{125} (2004), no.~1, 15--44.
 
 \bibitem[PW1]{PW}
 Q.~Peng and P.~Wu, \emph{A uniform gap above half entropy for quantum limits on closed hyperbolic manifolds},
@@ -1427,10 +2218,20 @@ Z.~Rudnick and P.~Sarnak,
 \paper{10.1007/BF02099418}{The behaviour of eigenstates of arithmetic hyperbolic manifolds},
 Comm. Math. Phys. \textbf{161} (1994), no.~1, 195--213.
 
-\bibitem[WP]{WP}
+\bibitem[WP1]{WP}
 P.~Wu and Q.~Peng, \emph{A uniform gap above half entropy for quantum limits on closed hyperbolic
 three-manifolds},
 Zenodo (2026), \href{https://doi.org/10.5281/zenodo.25676373}{doi:10.5281/zenodo.25676373}.
+
+\bibitem[WP2]{residuals}
+P.~Wu and Q.~Peng, \emph{Sharp logarithmic residuals and spectral-window exclusion for
+zero-entropy quantum limits on hyperbolic manifolds},
+Zenodo (2026), \href{https://doi.org/10.5281/zenodo.25673162}{doi:10.5281/zenodo.25673162}.
+
+\bibitem[WP3]{poly}
+P.~Wu and Q.~Peng, \emph{An explicit polynomial excess over half entropy
+on closed real hyperbolic manifolds},
+\href{https://github.com/zxcipo753/explicit-polynomial-entropy-excess-real-hyperbolic-manifolds/releases/tag/v1.0.0}{preprint} (2026).
 
 \bibitem[Zha]{Zhang}
 Z.~Zhang, \href{https://zhengyangzhang06.github.io/que.html}{\emph{The strict closed-orbit mass bound, a

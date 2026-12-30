@@ -139,7 +139,7 @@ def check_projection():
     start, stop, grad = F(2, 5), F(1, 2), F(1, 4)
     require(2*start-grad > stop and 1-grad > stop, "strip linearization")
     require(stop-start == F(1, 10), "strip length exponent")
-    require((stop-start)/2 == F(1, 20), "saving in section 8")
+    require((stop-start)/2 == F(1, 20), "weaker strip saving in the appendix")
     return count
 
 
@@ -249,6 +249,47 @@ def check_covariance():
     return count
 
 
+def check_scalars():
+    """Finite instances of the pivot identity, elimination and final scales."""
+    values = tuple(product(range(-1, 2), repeat=2))
+    unit = (1, 0)
+    count = 0
+    for pivot, slope in product(values, repeat=2):
+        if pivot == (0, 0) or slope == (0, 0):
+            continue
+        z = div(slope, pivot)
+        for u, v in product(values, repeat=2):
+            a, b = sub(v, unit), sub(v, u)
+            edge = sub(a, mul(slope, b))
+            rhs = sub(sub(edge, sub(a, u)), mul(z, sub(v, mul(pivot, b))))
+            require(rhs == sub(u, mul(z, v)), "pivot difference")
+            count += 1
+    # The third coefficient is one. Solve for the last coordinate
+    # of a kernel vector and check the elimination identity.
+    def add(z, w):
+        return (z[0] + w[0], z[1] + w[1])
+
+    for c, d, r, s in product(values, repeat=4):
+        last = sub((0, 0), add(mul(c, r), mul(d, s)))
+        for x, y, z in ((unit, (0, 1), (2, -1)), ((1, -2), (2, 3), (-1, 0))):
+            lhs = mul(last, add(add(mul(c, x), mul(d, y)), z))
+            rhs = add(mul(c, sub(mul(last, x), mul(r, z))),
+                      mul(d, sub(mul(last, y), mul(s, z))))
+            require(lhs == rhs, "complex coefficient elimination")
+            count += 1
+    width = F(1, 128)
+    theta = width / 16
+    require(F(1, 24) > F(1, 32) > F(1, 40) > F(1, 50) > 2*width,
+            "circle and initial strip scales")
+    require(F(1, 50)-2*width-width/50 > width/5,
+            "initial direction error")
+    require(width/2-width/4-width/50 > width/5,
+            "successive direction error")
+    require(width/5-2*theta == 3*width/40 > 0, "tangential phase error")
+    require(F(1, 2)-theta > 2*theta, "mixed Taylor remainder")
+    return count + 5
+
+
 def main():
     checks = (
         ("block prices and offsets", check_codes),
@@ -257,6 +298,7 @@ def main():
         ("finite weighted matching", check_weighted_matching),
         ("complementary block profiles", check_profiles),
         ("Fourier fourth moment, covariance and flat example", check_covariance),
+        ("scalar identities and tangential scales", check_scalars),
     )
     for name, check in checks:
         print("PASS  {}  ({} cases)".format(name, check()))

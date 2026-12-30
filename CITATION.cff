@@ -2,8 +2,7 @@ cff-version: 1.2.0
 type: software
 message: "Please cite the preprint for its results and this companion for the finite calculations."
 title: "Half entropy and quantum limits on finite-volume hyperbolic surfaces and three-manifolds"
-version: "1.0.0"
-date-released: 2026-12-28
+date-released: "2026-12-28"
 authors:
   - family-names: "Peng"
     given-names: "Qian"
@@ -13,9 +12,9 @@ authors:
     given-names: "Peiwei"
     orcid: "https://orcid.org/0009-0008-3096-1669"
 abstract: >-
-  Exact finite checks accompanying the analysis of probability quantum limits
-  on hyperbolic surfaces and three-manifolds. The program tests counting,
-  matching, determinant and Fourier identities on finite examples.
+  Exact finite checks accompanying entropy estimates for semiclassical limits on
+  hyperbolic surfaces and three-manifolds. The examples test counting, matching,
+  determinant and Fourier identities, complex scalar elimination and tangential scales.
 keywords:
   - "semiclassical measures"
   - "metric entropy"
@@ -34,4 +33,4 @@ preferred-citation:
       orcid: "https://orcid.org/0009-0008-3096-1669"
   year: 2026
   month: 12
-  notes: "Preprint"
+  notes: "Source revision of the preprint first released on December 28, 2026."
